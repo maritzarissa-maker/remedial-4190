@@ -65,9 +65,8 @@ fun main () {
   printIn("Hasil perhitungan: $hasil")
 }
 ```
-```
  **Hasil: 20** 
-```
+
 ### Contoh 2
 ```
 fun main () {
@@ -78,9 +77,8 @@ fun main () {
   printIn("Total pembayaran: %total")
 }
 ```
-```
 **Total pembayaran; 25000**
-```
+
 ### Contoh 3
 ```
 fun main () {
@@ -91,9 +89,8 @@ fun main () {
   printI("Apakah lulus? %hasil")
 }
 ```
-```
 **Apakah lulus? true** 
-```
+
 ### Contoh 4
 ```
 fun main() {
@@ -104,9 +101,8 @@ fun main() {
   printIn("Boleh masuk ruangan: %masuk_ruangan")
 }
 ```
-```
 **Boleh masuk ruangan: true**  
-```
+
 ### Contoh 5
 ```
 fun main() { 
@@ -119,4 +115,3 @@ fun main() {
 **Nilai angka: 6**
 
 **Nilai perkalian: 12**
-```
