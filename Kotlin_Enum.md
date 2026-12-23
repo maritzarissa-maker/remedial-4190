@@ -89,5 +89,132 @@ fun main() {
   }
 }
 ```
-Hasil yang dikeluarkan adalah LOW, MEDIUM, HIGH karena `Level.entries`` digunakan untuk mengambil seluruh nilai yang ada pada Enum Class Level. Perulangan akan terus berjalan sampai seluruh nilai Enum selesai ditampilkan.
+Hasil yang dikeluarkan adalah **LOW, MEDIUM, HIGH** karena `Level.entries`` digunakan untuk mengambil seluruh nilai yang ada pada Enum Class Level. Perulangan akan terus berjalan sampai seluruh nilai Enum selesai ditampilkan.
+
+## E. Properti Name dan Ordinal
+Pada setiap nilai yang ada dalam Enum memiliki 2 properti bawaan, yaitu `name` dan `ordinal`. Kedua ini dapat digunakan untuk mendapatkan informasi mengenai nilai Enum. 
+Properti | Fungsi |
+---------| ------ |
+`name` | Mengambil nama nilai Enum dalam bentuk String |
+`ordinal` | Mengambil urutan nilai Enum, dimulai dari 0 |
+
+```
+enum class Level {
+  LOW, 
+  MEDIUM, 
+  HIGH
+}
+fun main() {
+  val myLevel =Level.HIGH
+  printIn(myLevel.name)
+  printIn(myLevel.ordinal)
+}
+```
+Hasil yang akan keluar adalah **HIGH** dan **2**. `myLevel.name` digunakan untuk mengambil nilai Enum, yaitu **HIGH** dan `myLevel.ordinal` digunakan untuk mengambil posisi nilai dalam daftar, karena **HIGH** berada di urutan kedua, maka angka 2 akan keluar.
+
+## F. Enum dengan Properti
+Selain menyimpan daftar nilai, Enum Class juga dapat memiliki properti tambahan seperti kelas biasa. Properti memungkinkan setiap nilai Enum memiliki informasi masing-masing, untuk menambahkannya dapat menggunakan tanda kurung setelah nama kelas Enum. 
+```
+enum class Color(val hex:String) {
+  RED("#FF0000"),
+  GREEN("#00FF00"),
+  BLUE("#0000FF")
+}
+fun main() {
+  val myColor = Color.GREEN
+  printIn(myColor.hex)
+}
+```
+Hasil yang akan keluar dari kode tersebut adalah **#00FF00** karena `val hex: String` merupakan properti yang digunakan untuk menyimpan kode sedangkan `myColor.hex` digunakan untuk mengambil kode warna yang dimiliki oleh nilai tersebut.
+
+## G. 5 Contoh Penerapan
+### Contoh 1. Keanggotaan
+```
+enum class Keanggotaan {
+  REGULER,
+  PREMIUM, 
+  VIP
+}
+fun main() {
+  val anggota = Keanggotaan.PREMIUM
+  printIn("Jenis anggota: $anggota")
+}
+```
+**Jenis anggota: PREMIUM** 
+
+### Contoh 2. Status pesanan
+```
+enum class Status {
+  DIPROSES,
+  DIKIRIM, 
+  SELESAI
+}
+fun main() {
+  val pesanan = Status.DIPROSES
+  vak keterangan = when (pesanan) {
+      Status.DIPROSES -> "Pesanan sedang diproses"
+      Status.DIKIRIM -> "Pesanan sedang dikirim"
+      Status.SELESAI -> "Pesanan telah tiba"
+  }
+  printIn(keterangan) 
+}
+```
+**Pesanan sedang diproses**
+
+### Contoh 3. Nama hari
+```
+enum class Hari {
+  SENIN, 
+  SELASA, 
+  RABU,
+  KAMIS,
+  JUMAT,
+  SABTU, 
+  MINGGU
+}
+fun main() {
+  for (hari in Hari.entries) {
+    printIn(hari)
+  }
+}
+```
+**SENIN**
+**SELASA**
+**RABU**
+**KAMIS**
+**JUMAT**
+**SABTU**
+**MINGGU**
+
+### Contoh 4. Nama dan urutan warna
+```
+enum class Warna {
+  MERAH, 
+  KUNING, 
+  HIJAU
+}
+fun main() {
+  val lampu_lalulintas = Warna.HIJAU
+  printIn("Nama warna: ${lampu_lalulintas.name}")
+  printIn("Urutan warna: ${lampu_lalulintas.ordinal}")
+}
+```
+**Nama warna: HIJAU**
+**Urutan warna: 3**
+
+### Contoh 5. Biaya pengiriman
+```
+enum class Pengiriman(val biaya: Int) {
+  REGULER(10000),
+  EXPRESS(20000), 
+  SAME_DAY(30000)
+}
+fun main() {
+  val layanan = Pengiriman.SAME_DAY
+  printIn("Layanan: ${layanan.name}")
+  printIn("Biaya pengiriman: Rp${layanan.biaya}")
+}
+```
+***Layanan: EXPRESS**
+**Biaya pengiriman: Rp30000**
 
