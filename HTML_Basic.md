@@ -1,5 +1,5 @@
 ---
-title: "JS Object this"
+title: "HTML Basic"
 desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elit erat, bibendum quis eleifend id."
 thumbnail: "asset/thumbnail.webp"
 author: 
