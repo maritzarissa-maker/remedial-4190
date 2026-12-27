@@ -1,32 +1,17 @@
 ---
-title: "HTML Audio or Video"
-desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elit erat, bibendum quis eleifend id."
-thumbnail: "asset/thumbnail.webp"
-author: 
-  - name: "Maritza Rafaliandra Yudhistira"
-    role: "writer"
-  - name: "John Doe"
-    role: "tester"
-published: "2026-12-08"
-modified: "2026-12-08"
-category:
-  - "linux"
-  - "package"
-  - "tech"
-tags:
-  - "noctalia"
-  - "wayland"
-  - "linux desktop"
+date: 2026-12-27
+title: "HTML References Audio/Video"
+group: "HTML"
+sorts: 1
+terms: "programing"
+owner: Maritza Rafaliandra Yudhistira
+description: "Membahas *methods, properties, events* yang diguakan untuk memperoleh informasi `<audio>` dan `<video>`.
 ---
 
-## A. HTML Audi dan Video DOM Reference
-HTML5 DOM menyediakan 3 komponen utama untuk mengelola audio dan video, yaitu:
-1. **Methods**: Fungsi yang digunakan untuk menjalankan tindakan tertentu pada audio atau video
-2. **Properties**: atribut digunakan untuk mendapatkan atau mengubah informasi dari audio dan video
-3. **Events**: peristiwa yang terjadi saat audio dan video mengalami perubahan tertentu
-Ketiganya dapat digunakan melalui JavaScript untuk mengatur `<audio>` dan `<video>`.
+## General
+HTML5 DOM menyediakan 3 komponen untuk mengelola elemen audio dan video, yaitu *methods*, *properties*, dan *events* yang dapat digunakan melalui JavaScript.
 
-## B. HTML Audio atau Video Methods
+### HTML Audio/Video Methods
 Fungsi yang digunakan untuk menjalankan tindakan tertentu pada elemen audio video.
 | Method | Fungsi |
 | ------ | ------ |
@@ -36,7 +21,7 @@ Fungsi yang digunakan untuk menjalankan tindakan tertentu pada elemen audio vide
 | `play()' | Memulai pemutaran audio dan video |
 | `pause()` | Menghentikan sementara pemutaran audio atau video |
 
-## C. HTML Audio/Video Properties
+### HTML Audio/Video Properties
 Bagian yang digunakan untuk mendapatkan informasi dari audio atau video.
 | Property | Fungsi |
 | -------- | ------ |
@@ -70,7 +55,7 @@ Bagian yang digunakan untuk mendapatkan informasi dari audio atau video.
 | `videoTracks` | Property untuk jalur video yang sudah tidak disarankan untuk digunakan |
 | `volume` | Mengatur tingkat volume media |
 
-## D. HTML Audio/Video Events
+### HTML Audio/Video Events
 Peristiwa yang terjadi ketika audio atau video melakukan tindakan tertentu.
 | Event | Fungsi |
 | ----- | ------ | 
@@ -96,3 +81,38 @@ Peristiwa yang terjadi ketika audio atau video melakukan tindakan tertentu.
 | `timeupdate` | Terjadi ketika posisi waktu pemutaran berubah |
 | `volumechange` | Terjadi ketika volume media berubah |
 | `waiting` | Terjadi ketika video berhenti sementara karena membutuhkan data untuk memutar frame berikutnya |
+
+## Attribute
+### Perbedaan Methods, Properties, dan Events
+| Komponen | Kegunaan | Contoh |
+| -------- | -------- | ------ |
+| Methods | Menjalankan tindakan pada media | `play()`, `pause()`, `load()` |
+| Properties | Mendapatkan atau mengubah informasi media | `currentTime`, `volume`, `duration` |
+| Events | Mendeteksi perubahan pada media | `play`, `pause`, `ended` |
+
+### Elemen HTML yang digunakan
+1. `<sudio>` untuk menambahkan media audio ke halaman web
+2. `<video>` untuk menambahkan media video ke halaman web
+3. JavaSCript digunakan untuk mengakses *methods, properties, events*
+
+### Catatan Penggunaan
+1. Nama *methods, properties, events* diperhatikan kapital dan nonkapitalnya, memiliki fungsi berbeda tapi dapat digunakan bersamaan.
+2. `videoTracks` berstatus *deprecated* sehingga tidak disarankan dipakai.
+
+## Example
+----
+
+## Security and Privacy
+----
+
+## Technical Summary
+----
+
+## Spesifications
+----
+
+## Compatibility
+----
+
+## Reference
+W3Schools. (n.d.). *HTML Audio/Video DOM Reference.* Retrieved December 27, 2026, from https://www.w3schools.com/tags/ref_av_dom.asp 
