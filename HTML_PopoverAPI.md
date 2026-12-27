@@ -1,30 +1,19 @@
 ---
-title: "HTML Popover API"
-desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elit erat, bibendum quis eleifend id."
-thumbnail: "asset/thumbnail.webp"
-author: 
-  - name: "Maritza Rafaliandra Yudhistira"
-    role: "writer"
-  - name: "John Doe"
-    role: "tester"
-published: "2026-12-08"
-modified: "2026-12-08"
-category:
-  - "linux"
-  - "package"
-  - "tech"
-tags:
-  - "noctalia"
-  - "wayland"
-  - "linux desktop"
+date: 2026-12-27
+tittle: "HTML Popover API"
+Group: "HTML"
+sorts: 1
+terms: "programming"
+owner: Maritza Rafaliandra Yudhistira
+description: "Penjelesan fitur tambahan HTML yaitu Popover API untuk pengembangan elemen pop-up"
 ---
 
-## A. Popover API
+## General 
+### Pengertian 
 Sebuah fitur bawaan HTML yang dapat memungkinkan kita membuat elemen yang muncul di atas halaman web tanpa harus menulis kode JavaScript. Sebelum fitur ini hadir, pengembang harus membuat kode sendiri untuk:
 1. Menampilkan dan menyembunyikan elemen
 2. Mengatur agar pop-up selalu berada di atas elemen halaman lain menggunakan `z-index`.
 3. Menutup pop-up ketika pengguna memencet `Esc`.
-
 Sekarang browser dapat menangani semua proses secara otomatis. Popover API sudah didukung oleh browser modern.
 ```
 <button popovertarget="tip1">Show Tip</button>
@@ -35,14 +24,20 @@ Sekarang browser dapat menangani semua proses secara otomatis. Popover API sudah
 ```
 Ketika tombol diklik pop-up akan muncul. Pengguna bisa menutupnya dengan mengklik area di luar pop-up atau menekan `Esc`.
 
-**Jenis Popover**
+### Jenis Popover 
 1. Popover biasa (`popover` atau `popover="auto"`)
 Jenis ini akan tertutup ketika pengguna mengklik area di luar pop-up, jika pop-up lain dibuka, maka pop-up sebelumnya akan tertutup.
 2. Popover manual (`popover="manual"`)
 Jenis ini akan tetap terbuka sampai ditutup secara manual.
 
-## B. Fitur Tambahan
+### Fitur Tambahan
 Dapat menentukan tindakan yang dilakukan oleh tombol terhadap pop-up menggunakan atribut `popovertargetaction` yang memungkinkan tombol digunakan untuk menampilkan atau menyembunyikan pop-up secara terpisah. 
+| Nilai | Fungsi |
+| ----- | ------ |
+| `show` | membuka popover |
+| `hide` | menutup popover |
+| `toggle` | mengubah kondisi popover, dari terbuka ke tertutup dan sebaliknya |
+
 ```
 <button popovertarget="tip1" popovertargetaction="show">
     Show
@@ -56,9 +51,8 @@ Dapat menentukan tindakan yang dilakukan oleh tombol terhadap pop-up menggunakan
     Here we can show a helpful tip.
 </div>
 ```
-`popovertargetaction` adalah `toggle` yang artinya tombol akan bergantian membuka dan menutup pop-up setiap kali di klik.
 
-## C. Mengatur Tampilan Popover dengan CSS
+### Mengatur Tampilan Popover dengan CSS
 Tampilan pop-up bisa disesuaikan dengan CSS, misal dengan memberi jarak di bagian dalamnya dan membuat sudutnya melengkung lewat `border-radius`. Area dibelakang pop-up juga diatur tampilannya menggunakan pseudo-element CSS `: :backdrop`.
 ```
 [popover] {
@@ -70,13 +64,25 @@ Tampilan pop-up bisa disesuaikan dengan CSS, misal dengan memberi jarak di bagia
 }
 ```
 
-## D. Menggunakan Popover atau Dialog?
+### Menggunakan Popover atau Dialog?
 Popover dan `<dialog> samasama bisa menampilkan informasi di atas halaman web walaupun memiliki fungsi yang berbeda. 
 1. Popover untuk informasi ringan yang tidak menghalangi pengguna mengakses bagian halaman lain (menu, petunjuk, atau info tambahan).
 2. Dialog untuk situasi ketika pengguna harus menyelesaikan sesuatu sebelum melanjutkan, seperti konfirmasi.
 Popover digunakan untuk informasi tambahan yang tidak mengganggu dan dialog untuk hal yang perlu tindakan pengguna.
 
-## E. 5 Contoh 
+## Attribute 
+| Atribut | Fungsi |
+| ------- | ------ |
+| `popover` | mengubah suatu elemen HTML menjadi popover |
+| `popover="auto"` | membuat popover yang dapat tertutup ketika pengguna mengklik area di luar pop-up |
+| `popover="manual"` | membuat popover yang hanya dapat ditutup melalui tindakan manual |
+| `popovertarget` | menghubungkan tombol dengan elemen popover berdasarkan ID |
+| `popovertargetaction` | menentukan tindakan tombol terhadap popover, seperti show, hide, atau toggle |
+| `::backdrop` | mengatur tampilan area di belakang popover melalui CSS | 
+| `padding` | mengatur jarak bagian dalam popover | 
+| `border-radius` | mengatur kelengkungan sudut popover |
+
+## Example
 ### Contoh 1. Pop-up Informasi Buku
 ```
 <!DOCTYPE html>
@@ -288,3 +294,25 @@ Cara Menggunakan Website
 3. Klik tombol Pinjam Buku.
 --------------------------------
 ```
+
+## Security and Privacy 
+----
+
+## Techncal Summary
+----
+
+## Spesifications
+----
+
+## Compatibility 
+Terdapat beberap browser yang mendukung penggunaan Popover API secara penuh, yaitu: 
+| Browser | Versi |
+| ------- | ----- | 
+| Chrome | 114 | 
+| Edge | 114 | 
+| Firefox | 125 | 
+| Safari | 17 |
+| Opera | 100 | 
+
+## Reference 
+W3Schools. (n.d.). _Popover API_. Retrieved December 27, 2026, from https://www.w3schools.com/html/html5_popover.asp
