@@ -1,25 +1,15 @@
 ---
-title: "JS JSON Syntax"
-desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elit erat, bibendum quis eleifend id."
-thumbnail: "asset/thumbnail.webp"
-author: 
-  - name: "Maritza Rafaliandra Yudhistira"
-    role: "writer"
-  - name: "John Doe"
-    role: "tester"
-published: "2026-12-08"
-modified: "2026-12-08"
-category:
-  - "linux"
-  - "package"
-  - "tech"
-tags:
-  - "noctalia"
-  - "wayland"
-  - "linux desktop"
+date: 2026-12-27
+tittle: "JavaScript JSON Syntax"
+Group: "JavaScript"
+sorts: 1
+terms: "programming"
+owner: Maritza Rafaliandra Yudhistira
+description: "Penjelesan mengenai kepenulisan JSON"
 ---
 
-## A. JSON Syntax
+## Genegeral 
+### A. JSON Syntax
 Aturan penulisan sederhana JSON untuk menggambarka data terstruktur. Satu dokumen berisi satu nilai JSON, dapat berupa:
 1. Object
 2. Array
@@ -28,7 +18,7 @@ Aturan penulisan sederhana JSON untuk menggambarka data terstruktur. Satu dokume
 5. Boolean
 6. Null
 
-## B. JSON Object Literals
+### B. JSON Object Literals
 JSON Object ditulis di dalam kurung kurawal { } dan berisi properti berupa pasangan nama (key) dan nilai (value). Nama dan nilainya dipisahkan dengan titik dua (:), sedangkan antarpasangan dipisahkan dengan koma. Nama propertinya juga wajib diapit tanda kutip ganda.
 ```
 {
@@ -45,11 +35,11 @@ JSON Object ditulis di dalam kurung kurawal { } dan berisi properti berupa pasan
 | Boolean | `true` |
 | Null | `null` | 
 | Object | `{"name":"Tara"} |
-| Array | [1, 2, 3} |
+| Array | [1, 2, 3] |
 
 JSON pada dasarnya hanyalah format teks, bukan objek JavaScript. Setelah teks JSON berbentuk objek dikonversi dan disimpan ke dalam variabel, barulah ia menjadi objek JavaScript.
 
-## C. JSON Array Literals
+### C. JSON Array Literals
 Kumpulan nilai yang ditulis menggunakan kurung siku [], array dapat berisi nol atau lebih nilai yang tiap nilai dipisahkan tanda koma. 
 ```
 ["Le Mineral", "Aqua", "Cleo"]
@@ -58,11 +48,11 @@ Kumpulan nilai yang ditulis menggunakan kurung siku [], array dapat berisi nol a
   "Daging sapi",
   "Daging kambing"
 ]
-[A, B, C, D, E]
+[1, 2, 3, 4, 5, 6]
 ```
 JSON Array juga dapat menggunakan 6 jenis data JSON.
 
-## D. Aturan Dasar Penulisan JSON
+### D. Aturan Dasar Penulisan JSON
 Sintaks JSON terinspirasi dari penulisan objek javaScript, dengan JSON yang memiliki aturan lebih ketat. Beberapa aturan dasar JSON:
 1. Kurung kurawal { } digunakan untuk menuliskan Object.
 2. Properti ditulis dalam bentuk pasangan nama dan nilai.
@@ -70,10 +60,10 @@ Sintaks JSON terinspirasi dari penulisan objek javaScript, dengan JSON yang memi
 4. Kurung siku [ ] digunakan untuk menuliskan Array.
 5. String harus menggunakan tanda kutip ganda.
 
-## E. Hal Tidak Diperbolehkan di JSON
+### E. Hal Tidak Diperbolehkan di JSON
 Terdapat beberapa fitur yang tidak diperbolehkan di JSON walau di JavaScript diperbolehkan. Seperti nama program tanpa tanda kutip, string menggunakan kutip satu, koma setelah elemen terakhir, komentar. Penulisan JSON harus mengikuti aturan khusus agar dapat di baca. 
 
-## F. JSON Property Names
+### F. JSON Property Names
 Nama properti JSON harus berupa String dan ditulis menggunakan tanda kutip ganda, jika tidak maka tidak akan terbaca. 
 ```
 {
@@ -81,7 +71,7 @@ Nama properti JSON harus berupa String dan ditulis menggunakan tanda kutip ganda
 }
 ```
 
-## G. JSON Strings
+### G. JSON Strings
 String menggunakan tanda kutip ganda.
 ```
 {
@@ -90,7 +80,7 @@ String menggunakan tanda kutip ganda.
 ```
 Penggunaan tanda kutip satu tidak diperbolehkan untuk menulis Strings
 
-## H. Spasi Kosong
+### H. Spasi Kosong
 Whitespace adalah karakter kosong, misalnya spasi, tab, dan baris baru. Di JSON, whitespace yang berada di luar String tidak mengubah isi atau nilai data. Jadi, kita bebas memakai spasi dan baris baru supaya susunan JSON lebih enak dibaca.
 ```
 {"name":"Karelio", "age":26}
@@ -102,7 +92,7 @@ Whitespace adalah karakter kosong, misalnya spasi, tab, dan baris baru. Di JSON,
 }
 ```
 
-## I. Koma di Akhir
+### I. Koma di Akhir
 Pada JSON, koma tidak boleh diletakkan setelah properti terakhir pada Objek maupun nilai akhir Array. Berfungsi hanya untuk memisahkan satu properti atau nilai dengan yang berikutnya. 
 ```
 {
@@ -111,7 +101,7 @@ Pada JSON, koma tidak boleh diletakkan setelah properti terakhir pada Objek maup
 }
 ```
 
-## J. Komentar Tidak Diperbolehkan
+### J. Komentar Tidak Diperbolehkan
 Komentar tidak bisa ditulis di dalam JSON. Kalau di JavaScript kita bisa memakai // atau /* ... */, di JSON kedua bentuk komentar tersebut tidak diperbolehkan. Contoh penulisan yang salah:
 ```
 {
@@ -121,7 +111,22 @@ Komentar tidak bisa ditulis di dalam JSON. Kalau di JavaScript kita bisa memakai
 ```
 `// Nama pelanggan` menyebabkan penulisan tidak valid di JSON. 
 
-## K. 5 Contoh
+## Attribute
+| Komponen | Fungsi |
+| -------- | ------ |
+| { }	| menandai awal dan akhir JSON Object |
+| [ ]	| menandai awal dan akhir JSON Array |
+| """ """	| mengapit nama properti dan nilai String |
+| :	| memisahkan nama properti dengan nilainya |
+| ,	| memisahkan satu properti atau nilai dengan yang lainnya |
+| String	| menyimpan data berupa teks |
+| Number	| menyimpan data berupa angka |
+| Boolean	| menyimpan nilai logika true atau false |
+| null	| menunjukkan bahwa suatu nilai tidak tersedia |
+| Whitespace	| spasi, tab, atau baris baru yang berada di luar String dan tidak mengubah nilai JSON |
+| Trailing comma	| koma yang diletakkan setelah elemen terakhir dan tidak diperbolehkan dalam JSON |
+
+## Example
 ### Contoh 1. Data Anggota GYM
 ```
 const text = `{
@@ -203,3 +208,18 @@ console.log("Denda: " + peminjaman.denda);
 **Buku: Pesta Halloween**
 **Status: Dipinjam**
 **Denda: null**
+
+## Security and Privacy 
+----
+
+## Techncal Summary
+----
+
+## Spesifications
+----
+
+## Compatibility
+Sintaks JSON terinspirasi dari JavaScript, bedanya memiliki aturan penulisan yang lebih ketat dan harus mengikuti format penulisan yang telah ditentukan.
+
+## Reference
+W3Schools. (n.d.). _JavaScript JSON Syntax_. Retrieved December 27, 2026, from https://www.w3schools.com/js/js_json_syntax.asp
