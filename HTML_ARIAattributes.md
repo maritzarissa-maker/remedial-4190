@@ -1,28 +1,18 @@
 ---
-title: "HTML ARIA Attributes"
-desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elit erat, bibendum quis eleifend id."
-thumbnail: "asset/thumbnail.webp"
-author: 
-  - name: "Maritza Rafaliandra Yudhistira"
-    role: "writer"
-  - name: "John Doe"
-    role: "tester"
-published: "2026-12-08"
-modified: "2026-12-08"
-category:
-  - "linux"
-  - "package"
-  - "tech"
-tags:
-  - "noctalia"
-  - "wayland"
-  - "linux desktop"
+date: 2026-12-27
+tittle: "HTML ARIA Attributes"
+Group: "HTML"
+sorts: 1
+terms: "programming"
+owner: Maritza Rafaliandra Yudhistira
+description: "Penjelesan mengenai ARIA pada HTML"
 ---
 
-## A. Apa itu ARIA?
-ARIA atau _Accessible Rich internet Applications_ adalah kumpulan atribut HTML yang memberikan informasi tambahan pada teknologi asistif. ARIA membantu pengguna yang memiliki keterbatasan dalam memahami dungsi dan informasi di halaman web. 
+## General
+### Pengertian
+*Accessible Rich Internet Applications* (ARIA) kumpulan atribut HTML yang memberikan informasi tambahan pada teknologi asistif. ARIA membantu pengguna yang memiliki keterbatasan dalam memahami fungsi dan informasi di halaman web.
 
-## B. Aturan Pertama ARIA
+### Aturan Pertama ARIA
 Aturan pertama adalah **Gunakan elemen HTML asli jika tersedia**. Jika ingin membuat tombol, gunakan `<button>` daripada `<div>` yang harus diberi atribut `role="button"`.
 
 Hal ini karena `<button>` sudah memiliki fungsi bawaan untuk digunakan di keyboard dan dipindai screen reader. Sedangkan, elemen `<div>` tidak memiliki fungsi secara otomatis dan butuh kode tambahan. 
@@ -31,21 +21,34 @@ Hal ini karena `<button>` sudah memiliki fungsi bawaan untuk digunakan di keyboa
 ```
 ARIA digunakan untuk melengkapi elemen HTML bukan menggantikan elemnya yang sudah memiliki fungsi sesuai kebutuhan.
 
-## C. Atribut `aria-label`
+## Attributes
+### Atribut yang umum digunakan
+| Atribut | Fungsi |
+| ------- | ------ |
+| `aria-label` | Memberikan nama pada elemen yang tidak memiliki teks terlihat |
+| `aria-labelledby` | Menghubungkan elemen dengan ID elemen lain yang digunakan sebagai label |
+| `aria-describedby` | Menghubungkan elemen dengan ID lain yang memberikan penjelasan tambahan |
+| `aria-hidden="true"` | Menyembunyikan elemen dekoratifdari teknologi asistif |
+| `aria-expanded="true/false"` | Menunjukkan apakah bagian yang dapat dibuka dan ditutup sedang terbuka atau tertutup |
+| `aria-live="polite/assertive"` | Memberi tahu screen reader ketika terdapat perubahan konten tanpa memindahkan fokus pengguna |
+| `aria-current="page/step/..."` | Menandai bagian yang sedang aktif |
+| `aria-invalid="true/false"` | Menunjukkan apakah nilai input pada fomulir tidak memenuhi ketentuan validasi |
+
+### `aria-label` 
 Digunakan untuk memberikan nama atau keterangan pada elemen HTML yang tidak memiliki teks terlihat. Atribut sering digunakan pada tombol yang hanya menampilkan ikon. 
 ```
 <button aria-label="Close">X</button>
 ```
 Tombol hanya menampilkan simbol X, sedangkan screen reader membacanya sebagai "Close, button".
 
-Jika keterangan elemen sudah tersedia dalam teks lain, hanya perlu menggunakan `aria-labelledby` untuk menghubungkan elemen dengan teks yang sudah ada. 
+Jika keterangan elemen sudah tersedia dalam teks lain, hanya perlu menggunakan **`aria-labelledby`** untuk menghubungkan elemen dengan teks yang sudah ada. 
 ```
 <h2 id="cartTitle">Shopping cart</h2>
 <ul aria-labelledby="cartTitle">...</ul>
 ```
 `aria-labelledby="cartTitle"` menghubungkan elemen `<ul>` dengan elemen `id="cartTitle"`.
 
-## D. Atribut role
+### `role`
 Digunakan untuk menjelaskan fungsi suatu elemen kepada teknologi asistif. Sebagian besar elemen HTML sudah memiliki fungsi bawaan, sehingga atribut `role` diperlukan jika tidak ada elemen HTML yang sesuai untuk kebutuhan tertentu. 
 ```
 <div role="alert">Your session will end in 2 minute.</div>
@@ -60,7 +63,7 @@ Digunakan untuk menjelaskan fungsi suatu elemen kepada teknologi asistif. Sebagi
 | `tabpanel` | Menandai area konten yang berkaitan dengan tab |
 | `img` | Menandai kumpulan elemen yang secara bersama membentuk gambar |
 
-## E. Atribut `aria-live` 
+### `aria-live` 
 Ketika konten berubah tanpa memuat ulang halaman web, screen reader bisa saja tidak mengetahui perubahan. Atribut `aria-live` berguna untuk memberi tahu screen reader agar membaca informasi yang baru muncul.
 ```
 <p aria-live="polite" id="message"></p>
@@ -74,19 +77,7 @@ Ketika teks di dalam <p> berubah, screen reader akan mendapatkan informasi menge
 1. `polite` screen reader akan menunggu sampai selesai membaca info sebelumnya sebelum membaca yang baru.
 2. `assertive` screen reader akan menyampaikan informasi baru dengan memotong informasi yang sedang dibaca, hanya untuk pesan mendesak.
 
-## F. Atribut ARIA yang Umum Digunakan
-| Atribut | Fungsi |
-| ------- | ------ |
-| `aria-label` | Memberikan nama pada elemen yang tidak memiliki teks terlihat |
-| `aria-labelledby` | Menghubungkan elemen dengan ID elemen lain yang digunakan sebagai label |
-| `aria-describedby` | Menghubungkan elemen dengan ID lain yang memberikan penjelasan tambahan |
-| `aria-hidden="true"` | Menyembunyikan elemen dekoratifdari teknologi asistif |
-| `aria-expanded="true/false"` | Menunjukkan apakah bagian yang dapat dibuka dan ditutup sedang terbuka atau tertutup |
-| `aria-live="polite/assertive"` | Memberi tahu screen reader ketika terdapat perubahan konten tanpa memindahkan fokus pengguna |
-| `aria-current="page/step/..."` | Menandai bagian yang sedang aktif |
-| `aria-invalid="true/false"` | Menunjukkan apakah nilai input pada fomulir tidak memenuhi ketentuan validasi |
-
-## G. 5 Contoh 
+## Example
 ### Contoh 1. `aria-label` pada tombol
 ```
 <!DOCTYPE html>
@@ -237,3 +228,18 @@ Menu Rumah Makan Padang
 - Paket nasi dan lauk
 - Minuman
 ```
+
+## Security and Privacy
+----
+
+## Technical Summary
+----
+
+## Specification 
+----
+
+## Compatibility
+----
+
+## Reference
+W3Schools. (n.d.). _Web Accessibility - ARIA Attributes._ Retrieved December 27, 2026, from https://www.w3schools.com/html/html_accessibility_aria.asp
