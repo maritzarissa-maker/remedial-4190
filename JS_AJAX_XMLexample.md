@@ -1,30 +1,19 @@
 ---
-title: "JS Object this"
-desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elit erat, bibendum quis eleifend id."
-thumbnail: "asset/thumbnail.webp"
-author: 
-  - name: "Maritza Rafaliandra Yudhistira"
-    role: "writer"
-  - name: "John Doe"
-    role: "tester"
-published: "2026-12-08"
-modified: "2026-12-08"
-category:
-  - "linux"
-  - "package"
-  - "tech"
-tags:
-  - "noctalia"
-  - "wayland"
-  - "linux desktop"
+date: 2026-12-27
+tittle: "JavaScript AJAX XML File"
+Group: "JavaScript"
+sorts: 1
+terms: "programming"
+owner: Maritza Rafaliandra Yudhistira
+description: "Mengenai penjelasan contoh AJX XML File"
 ---
 
-## A. AJAX XML Example
-AJAX digunakan untuk melakukan komunikasi secara interaktif menggunakan file XML. Melalui AJAX halaman web dapat mengambil data dari file XML tanpa memuat ulang seluruh halaman dan kemudian dapat ditampilkan ke web. 
+## General 
+AJAX digunakan untuk melakukan komunikasi secara interaktif menggunakan file XML. Melalui AJAX halaman web dapat mengambil data dari file XML tanpa memuat ulang seluruh halaman dan kemudian dapat ditampilkan ke web.
 
-Terdapat contoh tombol **Get CD info** dan ketika diklik maka halaman web akan mengambil informasi file XML yang berisi koleksi CD. 
+Dokumentasi W3Schools memberi contoh pengambilan informasi koleksi CD dari file `cd_catalog.xml`. Saat tombol Get CD info ditekan, fungsi `loadDoc()` akan berjalan untuk meminta data XML tersebut ke server. Setelah responsnya diterima, data XML diolah menjadi tabel HTML lalu ditampilkan di halaman web.
 
-## B. Contoh Kode
+### Fungsi `loadDoc()
 Ketika menekan tombol **Get CD info** maka fungsi `loadDoc()` akan dijalankan. Fungsi `loadDoc()` memiliki tugas yaitu:
 1. Membuat objek `XMLHttpRequest` digunakan untuk mengirim permintaan data ke server.
 2. Menentukan fungsi yang akan dijalankan ketika respons dari server tersedia.
@@ -45,7 +34,7 @@ function loadDoc() {
 - `xhttp.open("GET", "cd_caralog.xml")` menentukan metode permintaan GET dan file XML yang diambil
 - `xhttp.send()` mengirim permintaan ke server
 
-## C. Mengolah respons XML
+### Fungsi `myFunction()`
 Ketika respon server diterima, fungsi `myFunction()` akan dijalankan dan berfungsi mengambil data dari file XML, menyusun menjadi tabel HTML, lalu menampilkan di halaman web.
 ```
 function myFunction(xml) {
@@ -74,7 +63,22 @@ function myFunction(xml) {
 - `childNodes[0].nodeValue` mengambil nilai teks dari elemen XML
 - `document.getElementById("demo").innerHTML = table` memasukkan tabel ke dalam elemen HTML dengan ID `demo`
 
-## D. 5 Contoh 
+## Attribute
+| Komponen | Fungsi |
+| -------- | ------ |
+| XMLHttpRequest() | membuat objek untuk mengirim permintaan dan menerima respons dari server |
+| onload | menentukan fungsi yang dijalankan ketika proses pemuatan respons selesai |
+| "open(""GET"", ""cd_catalog.xml"")" | menentukan metode permintaan dan lokasi file XML yang ingin diambil |
+| send() | mengirim permintaan ke server |
+| responseXML | mengambil respons server dalam bentuk dokumen XML |
+| getElementsByTagName() | mengambil elemen XML berdasarkan nama tag |
+| childNodes[0]	| mengakses node anak pertama dari suatu elemen |
+| nodeValue	| mengambil nilai teks dari node |
+| document.getElementById()	| mengakses elemen HTML berdasarkan ID |
+| innerHTML	| mengatur atau memasukkan konten HTML ke dalam suatu elemen |
+| for | melakukan perulangan untuk membaca setiap data XML yang ditemukan |
+
+## Example
 ### Contoh 1. Data Buku
 **File XML**
 ```
@@ -377,3 +381,17 @@ function loadDoc() {
 | Sosis Kenzler | 8500 |
 | Taro | 6000 |
 
+## Security and Privacy 
+----
+
+## Techncal Summary
+----
+
+## Spesifications
+----
+
+## Compatibility 
+---- 
+
+## Reference
+W3Schools. (n.d.). _JavaScript AJAX XML file_. Retrieved December 27, 2026, from https://www.w3schools.com/js/js_ajax_xmlfile.asp
