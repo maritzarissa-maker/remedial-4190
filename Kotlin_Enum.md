@@ -1,25 +1,15 @@
 ---
-title: "Kotlin Enum"
-desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elit erat, bibendum quis eleifend id."
-thumbnail: "asset/thumbnail.webp"
-author: 
-  - name: "Maritza Rafaliandra Yudhistira"
-    role: "writer"
-  - name: "John Doe"
-    role: "tester"
-published: "2026-12-08"
-modified: "2026-12-08"
-category:
-  - "linux"
-  - "package"
-  - "tech"
-tags:
-  - "noctalia"
-  - "wayland"
-  - "linux desktop"
+date: 2026-12-27
+tittle: "Kotlin Enum"
+Group: "Kotlin"
+sorts: 1
+terms: "programming"
+owner: Maritza Rafaliandra Yudhistira
+description: "Membahas Enum Classes dalam Kotlin yang digunakan untuk membuat kumpulan pilihan yang sudah ditentukan sebelumnya." 
 ---
 
-## A. Kotlin Enum
+## General 
+### A. Kotlin Enum
 Enum merupakan singkatan dari *Enumeration* yang berarti daftar yang sudah ditentukan. Enum Class digunakan untuk membuat daftar nilai yang pilihannya sudah ditetapkan sedari awal, artinya hanya bisa diisi dengan nilai yang sudah tersedia.
 
 Contohnya seperti sebuah tingkat kesulitan:
@@ -38,7 +28,7 @@ enum class Level {
 - *LOW, MEDIUM, HIGH* merupakan daftar nilai
 - Penulisan nilai Enum biasanya menggunakan kapital agar mudah dibedakan dengan variabel lain.
 
-## B. Menggunakan Enum (Use an Enum)
+### B. Menggunakan Enum (Use an Enum)
 Setelah Enum Class, kita dapat menggunakan nilai yang tersedia dengan menuliskan nama kelas Enum, tanda titik(.), kemudian nama Enum.
 ```
 enum class Level {
@@ -55,7 +45,7 @@ Hasil yang akan ditampilkan adalah **MEDIUM**.
 
 Keuntungan penggunaan Enum adalah dapat memeriksa nilai yang digunakan tersedia dan apabila salah ketik nama nilai maka akan memberikan pesan kesalahan. 
 
-## C. Enum dan When 
+### C. Enum dan When 
 Enum sering digunakan bersamaan dengan perintah ``when``. Perintah tersebut digunakan untuyk menentukan hasil berdasarkan nilai yang dimiliki suatu variabel. Ketika menggunakan Enum dan ``when``, maka Kotlin akan mengenali seluruh pilihan nilai, dan jika semua nilai Enum sudah diperiksa, maka tidak perlu lagi menggunakan ``else``.
 ```
 enum class Level {
@@ -75,7 +65,7 @@ fun main() {
 ```
 Hasil yang keluar adalah **Level sedang** karena variabel myLevel menyimpan nilai MEDIUM, sedangkan perintah ``when`` memeriksa nilai yang tersimpan di dalamvariabel tersebut. Karena seluruh Enum sudah dimasukkan ke dalam ``when`` maka tidak diperlukan lagi ``else``. Namun, jika masih ada nilai Enum yang masih belum diperiksa dan tidak terdapat ``else``, maka Kotlin akan menampilkan error.
 
-## D. Perulangan pada Enum (Loop Through an Enum)
+### D. Perulangan pada Enum (Loop Through an Enum)
 Kotlin menyediakan ``entries`` untuk mengambil seluruh nilai yang ada pada Enum Class. Nilai tersebut ditampilkan satu persatu menggunakan perulangan ``for`` sehingga tidak perlu menulis setiap nilai Enum secara manual. 
 ```
 enum class Level {
@@ -91,7 +81,7 @@ fun main() {
 ```
 Hasil yang dikeluarkan adalah **LOW, MEDIUM, HIGH** karena `Level.entries`` digunakan untuk mengambil seluruh nilai yang ada pada Enum Class Level. Perulangan akan terus berjalan sampai seluruh nilai Enum selesai ditampilkan.
 
-## E. Properti Name dan Ordinal
+### E. Properti Name dan Ordinal
 Pada setiap nilai yang ada dalam Enum memiliki 2 properti bawaan, yaitu `name` dan `ordinal`. Kedua ini dapat digunakan untuk mendapatkan informasi mengenai nilai Enum. 
 Properti | Fungsi |
 ---------| ------ |
@@ -112,7 +102,7 @@ fun main() {
 ```
 Hasil yang akan keluar adalah **HIGH** dan **2**. `myLevel.name` digunakan untuk mengambil nilai Enum, yaitu **HIGH** dan `myLevel.ordinal` digunakan untuk mengambil posisi nilai dalam daftar, karena **HIGH** berada di urutan kedua, maka angka 2 akan keluar.
 
-## F. Enum dengan Properti
+### F. Enum dengan Properti
 Selain menyimpan daftar nilai, Enum Class juga dapat memiliki properti tambahan seperti kelas biasa. Properti memungkinkan setiap nilai Enum memiliki informasi masing-masing, untuk menambahkannya dapat menggunakan tanda kurung setelah nama kelas Enum. 
 ```
 enum class Color(val hex:String) {
@@ -127,7 +117,27 @@ fun main() {
 ```
 Hasil yang akan keluar dari kode tersebut adalah **#00FF00** karena `val hex: String` merupakan properti yang digunakan untuk menyimpan kode sedangkan `myColor.hex` digunakan untuk mengambil kode warna yang dimiliki oleh nilai tersebut.
 
-## G. 5 Contoh Penerapan
+## Attribute
+### A. Elemen Enum
+| Elemen	| Fungsi |
+| ------- | ------ |
+| enum class	| Keyword untuk membuat kelas Enum |
+| Level	| Nama kelas Enum yang dibuat |
+| LOW, MEDIUM, HIGH	| Nilai-nilai yang tersedia dalam Enum |
+| entries	| Mengambil seluruh nilai yang terdapat dalam Enum Class |
+| name	| Mengambil nama nilai Enum dalam bentuk String |
+| ordinal	| Mengambil posisi nilai Enum, dimulai dari 0 |
+
+### B. Perintah dan Propert
+| Perintah / Properti | Kegunaan |
+| ------------------- | -------- |
+| when	| Menentukan hasil berdasarkan nilai Enum |
+| for |	Melakukan perulangan untuk membaca seluruh nilai Enum |
+| println()	| Menampilkan hasil ke layar dan berpindah ke baris berikutnya |
+| val	| Membuat variabel yang nilainya tidak dapat ditetapkan ulang |
+| Constructor property	| Menambahkan properti pada Enum Class agar setiap nilai  memiliki informasi masing-masing |
+
+## Example
 ### Contoh 1. Keanggotaan
 ```
 enum class Keanggotaan {
@@ -218,3 +228,17 @@ fun main() {
 ***Layanan: EXPRESS**
 **Biaya pengiriman: Rp30000**
 
+## Security and Privacy 
+----
+
+## Techncal Summary
+----
+
+## Spesifications
+----
+
+## Compatibility 
+----
+
+## Reference
+W3Schools. (n.d.). _Kotlin Enum Classes_. Retrieved December 27, 2026, from https://www.w3schools.com/kotlin/kotlin_enums.php
