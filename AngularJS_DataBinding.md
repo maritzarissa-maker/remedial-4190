@@ -179,5 +179,17 @@ app.controller('myCtrl', function($scope) {
 *Output*
 **Deskripsi buku: Buku ini membahas sejarah perkembangan perpustakaan di Indonesia**
 
+## Security and Privacy 
+----
+
+## Technical Summary
+----
+
+## Specification
+----
+
+## Compatibility
+----
+
 ## Reference
 W3Schools. (n.d.). _AngularjS Data Binding._ Retrived Desember 27, 2026, from https://www.w3schools.com/angularjs/angularjs_databinding.asp
