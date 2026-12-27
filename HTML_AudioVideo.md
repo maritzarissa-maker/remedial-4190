@@ -5,7 +5,7 @@ group: "HTML"
 sorts: 1
 terms: "programing"
 owner: Maritza Rafaliandra Yudhistira
-description: "Membahas *methods, properties, events* yang diguakan untuk memperoleh informasi `<audio>` dan `<video>`.
+description: "Membahas *methods, properties, events* yang diguakan untuk memperoleh informasi `<audio>` dan `<video>`."
 ---
 
 ## General
