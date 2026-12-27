@@ -1,31 +1,22 @@
 ---
-title: "AngularJS DataBinding"
-desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elit erat, bibendum quis eleifend id."
-thumbnail: "asset/thumbnail.webp"
-author: 
-  - name: "Maritza Rafaliandra Yudhistira"
-    role: "writer"
-  - name: "John Doe"
-    role: "tester"
-published: "2026-12-08"
-modified: "2026-12-08"
-category:
-  - "linux"
-  - "package"
-  - "tech"
-tags:
-  - "noctalia"
-  - "wayland"
-  - "linux desktop"
+date: 2026-12-27
+tittle: "AngularJS Data Binding"
+grop: ""
+sorts: 1
+terms: "programing"
+owner: Maritza Rafaliandra Yudhistira
+description: Penjelasan isi dan bagian AngularJS Data Binding
 ---
 
-## A. AngularJS Data Binding
-Proses menghubungkan dan menyamakan data antara *Model* dan *View* dalam AngularJS. Sederhananya, ini memungkinkan data yang tersimpan di program akan ditampilkan di web.
-- Model adalah tempat menyimpan data yang digunakan aplikasi
-- Vies adalah tampilan yang akan dilihat dan digunakan di halaman web
+## General 
+### Pengertian
+Data Binding pada AngularJS merupakan proses yang menghubungkan dan menyamakan data antara Model dan View agar data dalam aplikasi dapat ditampilkan pada halaman web. Sinkronisasi selalu dilakukan 2 arah, apabila data di Model berubah, maka tampilan View berubah, begitupun sebaliknya.
+Ada 2 bagian utama Data Binding, yaitu:
+1. Model, kumpulan data yang dipakai aplikasi
+2. View, bagian antarmuka yang dilihat dan digunakan pengguna, dibuat pakai HTML.
 
-## B. Data Model
-Data Model, kumpulan data yang dipakai oleh aplikasi. Pada AngularJS data disimpan di `$scope` yang ada di controller lalu diakses dan ditampilkan di View.
+### Data Model
+Kumpulan data yang digunakan oleh aplikasi. Data tersebut kemudian dapat diakses dan ditampilkan pada View.
 ```
 var app = angular.module('myApp', []);
 app.controller('myCtrl', function($scope) {
@@ -33,9 +24,9 @@ app.controller('myCtrl', function($scope) {
   $scope.lastname = "Park";
 });
 ```
-Hasil yang akan dikeluarkan adalah **Jay** dan **Park** karena `$scope` digunakan untuk penghubung. Variabel `firstname` dan `lastname` di dalam $scope memberikan nilai sesuai yang sudah diisi. 
+Data di `$scope` bisa ditampilkan di View, asalkan bagian View tersebut masih berada dalam cakupan Controller yang sama. Hasil yang akan dikeluarkan adalah **Jay** dan **Park** karena `$scope` digunakan untuk penghubung. Variabel `firstname` dan `lastname` di dalam $scope memberikan nilai sesuai yang sudah diisi. 
 
-## C. HTML View 
+### HTML View
 View menjadi bagian dari aplikasi yang akan menampilkan informasi pada pengguna, biasanya dibuat oleh HTML. View mengambil dan menampilkan data yang tersimpan dalam Model dan AngularJS menyediakan 2 cara untuk menampilkan kode. 
 1. Menggunakan `ng-bind`, perintah yang digunakan untuk menghubungkan isi suatu elemen HTML dengan data pada Model.
 ```
@@ -46,7 +37,7 @@ View menjadi bagian dari aplikasi yang akan menampilkan informasi pada pengguna,
 <p>Nama depan: {{ firstname }}</p>
 ```
 
-## D. Perintah ng-model
+### Perintah `ng-model`
 Perintah untuk menghubungkan data pada Model dengan elemen HTML yang dapat menerima input dari pengguna dengan 3 elemen:
 1. `input` untuk memasukkan data
 2. `select` untuk memilih salah satu
@@ -54,10 +45,10 @@ Perintah untuk menghubungkan data pada Model dengan elemen HTML yang dapat mener
 ```
 <input ng-model="firstname">
 ```
-Dengan `ng-model` data yang dimasukkan dapat disimpan dan digunakana
+Dengan `ng-model` data yang dimasukkan dapat disimpan dan digunakan.
 
-## E. Two-way Data Binding
-Proses menghubungkan data antar Model dan View yang berjalan dua arah. Semua perubahan pada Model akan langsung ditampilkan di View dan sebaliknya. Proses akan berlangsung otomatis sehingga tidak perlu diubah secara manual. 
+### Two-way Data Binding
+Proses menghubungkan data antar Model dan View yang berjalan dua arah. Semua perubahan pada Model akan langsung ditampilkan di View dan sebaliknya. Proses akan berlangsung otomatis sehingga tidak perlu diubah secara manual.
 ```
 <div ng-app="myApp" ng-controller="myCtrl">
   Name: <input ng-model="firstname">
@@ -73,8 +64,8 @@ app.controller('myCtrl', function($scope) {
 </script>
 ```
 
-## F. AngularJS Controller
-Bertugas mengatur data dan fungsi yang digunakan dalam aplikasi yang biasanya dibuat menggunakan `app.controller()` dan menggunakan `$scope` untuk menghubungkan dengan View. Dengan Data Binding, Controller tidak perlu mengatur tampilan halaman secara langsung dan hanya perlu mengelola data, sedangkan AngularJS menyesuaikan tampilan ketika berubah. 
+### AngularJS Controller
+Bertugas mengatur data dan fungsi yang digunakan dalam aplikasi yang biasanya dibuat menggunakan `app.controller()` dan menggunakan `$scope` untuk menghubungkan dengan View. Dengan Data Binding, Controller tidak perlu mengatur tampilan halaman secara langsung dan hanya perlu mengelola data, sedangkan AngularJS menyesuaikan tampilan ketika berubah.
 ```
 <div ng-app="myApp" ng-controller="myCtrl">
   <h1 ng-click="changeName()">{{firstname}}</h1>
@@ -91,7 +82,22 @@ app.controller('myCtrl', function($scope) {
 </script>
 ```
 
-## G. 5 Contoh
+## Attribute
+| Atribut | Fungsi |
+| ------- | ------ |
+| `ng-app` | Menandai elemen utama dan permulaan aplikasi |
+| `ng-controller` | Menghubungkan bagian View dengan Controller tertentu |
+| `ng-bind` | Menghubungkan isi HTML dengan data dari Model |
+| `ng-model` | Menghubungkan data di Model dengan elemen HTML |
+| `ng-click` | Menjalankan fungsi ketika elemen di klik |
+| `{{ }}` | Menampilkan hasil ekspresi dari model pada halaman HTML |
+
+**Elemen HTML yang dapat menggunakan `ng-model`**
+- `<input>` menerima masukan data dari pengguna
+- `<select>` menyediakan pilihan pada pengguna
+- `<textarea>` menerima masukan teks lebih panjang
+
+## Example
 ### Contoh 1. Nama Pengguna
 ```
 <div ng-app="">
@@ -101,7 +107,7 @@ app.controller('myCtrl', function($scope) {
 </div>
 ```
 *Input:*
-**Mara**
+**Jay**
 *Output*
 **Hi, Jay!**
 
@@ -172,3 +178,6 @@ app.controller('myCtrl', function($scope) {
 **Buku ini membahas sejarah perkembangan perpustakaan di Indonesia**
 *Output*
 **Deskripsi buku: Buku ini membahas sejarah perkembangan perpustakaan di Indonesia**
+
+## Reference
+W3Schools. (n.d.). _AngularjS Data Binding._ Retrived Desember 27, 2026, from https://www.w3schools.com/angularjs/angularjs_databinding.asp
