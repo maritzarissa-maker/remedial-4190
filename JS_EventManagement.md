@@ -1,28 +1,17 @@
 ---
-title: "JS Event Management"
-desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elit erat, bibendum quis eleifend id."
-thumbnail: "asset/thumbnail.webp"
-author: 
-  - name: "Maritza Rafaliandra Yudhistira"
-    role: "writer"
-  - name: "John Doe"
-    role: "tester"
-published: "2026-12-08"
-modified: "2026-12-08"
-category:
-  - "linux"
-  - "package"
-  - "tech"
-tags:
-  - "noctalia"
-  - "wayland"
-  - "linux desktop"
+date: 2026-12-27
+tittle: "JavaScript Management Event"
+Group: "JavaScript"
+sorts: 1
+terms: "programming"
+owner: Maritza Rafaliandra Yudhistira
+description: "Penjelesan mengenai cara mengelola kejadian atau events dalam JavaScript"
 ---
 
-## A. JavaScript Event Management
-Proses mengelola kejadian dalam JavaScript  yang mencakuo 3 hal utama **menambahkan, menghapus, dan mengendalikan**.
+## General
+Management Event adalah proses mengelola kejadian dalam JavaScript  yang mencakuo 3 hal utama **menambahkan, menghapus, dan mengendalikan**.
 
-## B. Menambahkan Events (Adding Events)
+### A. Menambahkan Events (Adding Events)
 Menambahkan menggunakan `addEventListener()` untuk HTML mendengar kejadian dan menjalankan fungsi.
 ```
 <button id="btn">Click</button>
@@ -37,7 +26,7 @@ function myFunction() {
 ```
 `getElementById()` digunakan untuk mengambil elemen HTML berdasar ID, `myFunction()` fungsi yang dijalankan ketika di klik, `innerHTML` untuk mengubah isi eleme HTML.
 
-## C. Menghapus Event (Removing Events)
+### B. Menghapus Event (Removing Events)
 Menggunakan `removeEventListener()` yang digunakan untuk menghentikan elemen agar tidak menjalankan fungsi ketika suatu event terjadi. 
 ```
 <button id="add">Add</button>
@@ -61,7 +50,7 @@ remove.addEventListener("click", function () {
 ```
 Terdapat beberapa yang harus diperhatikan, programmer harus menggunakan fungsi bernama yang sama seperti fungsi yang digunakan saat menambahkan event listener.
 
-## D. Memblokir Event (Blocking Event)
+### C. Memblokir Event (Blocking Event)
 Menggunakan metode `preventDefault() untuk mencegah perilaku bawaan dari elemen HTML. 
 ```
 <a href="https://www.w3schools.com" id="link">Go to W3Schools</a>
@@ -76,7 +65,19 @@ link.addEventListener("click", function (event) {
 ```
 Tautan tetap dapat diklik tetapi tidak mengarahkan ke halaman tujuan.
 
-## E. 5 Contoh
+## Attribute
+| Komponen | Fungsi |
+| -------- | ------ | 
+| addEventListener()	| enambahkan event listener pada elemen HTML agar dapat merespons suatu kejadian |
+| removeEventListener()	| menghapus event listener yang sebelumnya telah ditambahkan |
+| preventDefault() | mencegah perilaku bawaan dari suatu event |
+| getElementById() | mengambil elemen HTML berdasarkan nilai ID |
+| innerHTML | mengubah atau memasukkan konten HTML ke dalam suatu elemen |
+| function | mendefinisikan sekumpulan kode yang dapat dijalankan ketika dipanggil |
+| event	| parameter yang memberikan informasi mengenai event yang sedang terjadi |
+| click	| jenis event yang terjadi ketika pengguna mengeklik suatu elemen |
+
+## Example
 ### Contoh 1. Tampilan ketika Tombol diklik
 ```
 <button id="tombol">Klik Saya</button>
@@ -90,7 +91,7 @@ tombol.addEventListener("click", function() {
 ```
 *Sebelum di klik* => **Klik saya**
 *Setelah di klik* => **Klik saya**
-                     **Selamat datang**
+                     **Selamat datang!**
 
 ### Contoh 2. Menghapus Event klik
 ```
@@ -151,3 +152,18 @@ simpan.addEventListener("click", function() {
 </script>
 ```
 Muncul **Data berhasil disimpan** ketika tombol di klik. 
+
+## Security and Privacy 
+----
+
+## Techncal Summary
+----
+
+## Spesifications
+----
+
+## Compatibility 
+----
+
+## Reference
+W3Schools. (n.d.). _JavaScript Event Management_. Retrieved December 27, 2026, from https://www.w3schools.com/js/js_events_management.asp
