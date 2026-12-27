@@ -1,7 +1,7 @@
 ---
 date: 2026-12-27
 tittle: "AngularJS Data Binding"
-grop: ""
+group: "AngularJS"
 sorts: 1
 terms: "programing"
 owner: Maritza Rafaliandra Yudhistira
