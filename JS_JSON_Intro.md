@@ -2,10 +2,10 @@
 date: 2026-12-27
 tittle: "JavaScript JSON Intro"
 Group: "JavaScript"
-sorts: 1
+sorts: 201
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
-description: "Penjelesan mengenai penulisan JSON"
+description: "An Introduction to JSON in JavaScript"
 ---
 
 ## General 
