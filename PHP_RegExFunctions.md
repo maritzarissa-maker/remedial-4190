@@ -5,7 +5,7 @@ Group: "PHP"
 sorts: 1
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
-description: "Penjelesan mengenai fungsi Regular Expression dalam PHP. 
+description: "Penjelesan mengenai fungsi Regular Expression dalam PHP."
 ---
 
 ## General 
