@@ -100,19 +100,19 @@ Peristiwa yang terjadi ketika audio atau video melakukan tindakan tertentu.
 2. `videoTracks` berstatus *deprecated* sehingga tidak disarankan dipakai.
 
 ## Example
-----
+Bagian Example tidak disertakan karena pada halaman tidak tersedia.
 
 ## Security and Privacy
-----
+Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
 ## Technical Summary
-----
+Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-----
+Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility
-----
+Bagian Compayibility tidak disertakan karena pada halaman tidak tersedia.
 
 ## Reference
 W3Schools. (n.d.). *HTML Audio/Video DOM Reference.* Retrieved December 27, 2026, from https://www.w3schools.com/tags/ref_av_dom.asp 
