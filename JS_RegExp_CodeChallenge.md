@@ -27,7 +27,7 @@ Kerjakan empat langkah berikut di dalam elemen <script>:
 <p id="demo"></p>
 
 <script>
-const text = "Call 555-1234 or 555-9876 today.";
+const text = "Call 666-2227 or 666-2022 today.";
 
 const phone = /\d{3}-\d{4}/g;
   
@@ -50,7 +50,7 @@ document.getElementById("demo").innerHTML =
 
 ### Output
 ```
-555-1234,555-9876
+666-2227, 666-2022
 true
 Call ###-#### or ###-#### today.
 ```
