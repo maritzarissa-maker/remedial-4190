@@ -154,16 +154,16 @@ simpan.addEventListener("click", function() {
 Muncul **Data berhasil disimpan** ketika tombol di klik. 
 
 ## Security and Privacy 
-----
+Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
 ## Techncal Summary
-----
+Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-----
+Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility 
-----
+Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
 
 ## Reference
 W3Schools. (n.d.). _JavaScript Event Management_. Retrieved December 27, 2026, from https://www.w3schools.com/js/js_events_management.asp
