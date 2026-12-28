@@ -156,16 +156,16 @@ fn main() {
 **Rata-rata nilai: 85**
 
 ## Security and Privacy 
-----
+Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
 ## Techncal Summary
-----
+Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-----
+Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility 
-----
+Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
 
 ## Reference
 W3Schools. (n.d.). Rust Functions. Retrieved December 28, 2026, from https://www.w3schools.com/rust/rust_functions.php
