@@ -161,13 +161,13 @@ console.log(anggotaUnik);
 **Set(3) {"Jay", "Jake", "Riki"}**
 
 ## Security and Privacy 
-----
+Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
 ## Techncal Summary
-----
+Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-----
+Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility 
 JavaAcript Set merupakan fitur **ES6 (ECMAScript 2015)** yang sudah didukung penuh oleh browser.|
