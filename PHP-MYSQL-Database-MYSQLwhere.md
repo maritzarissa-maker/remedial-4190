@@ -1,6 +1,6 @@
 ---
 date: 2026-12-27
-tittle: "PHP MYSQL Where"
+tittle: "PHP MYSQL Database MYSQL Where"
 Group: "PHP"
 sorts: 125
 terms: "programming"
