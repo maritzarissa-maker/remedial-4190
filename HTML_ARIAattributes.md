@@ -2,10 +2,10 @@
 date: 2026-12-27
 tittle: "HTML ARIA Attributes"
 Group: "HTML"
-sorts: 1
+sorts: 126
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
-description: "Penjelesan mengenai ARIA pada HTML"
+description: "Explanation of ARIA in HTML"
 ---
 
 ## General
@@ -236,7 +236,7 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Specification 
-Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
+Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility
 Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
