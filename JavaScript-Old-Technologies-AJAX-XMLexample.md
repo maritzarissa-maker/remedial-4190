@@ -1,6 +1,6 @@
 ---
 date: 2026-12-27
-tittle: "JavaScript AJAX XML File"
+tittle: "JavaScript Old Technologies AJAX XML File"
 Group: "JavaScript"
 sorts: 321
 terms: "programming"
