@@ -2,10 +2,10 @@
 date: 2026-12-27
 tittle: "JavaScript Management Event"
 Group: "JavaScript"
-sorts: 1
+sorts: 68
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
-description: "Penjelesan mengenai cara mengelola kejadian atau events dalam JavaScript"
+description: "Explanation of How to Handle Events in JavaScript"
 ---
 
 ## General
@@ -160,7 +160,7 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
+Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility 
 Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
