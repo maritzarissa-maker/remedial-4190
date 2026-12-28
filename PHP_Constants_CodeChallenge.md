@@ -28,8 +28,8 @@ define("GREETING", "Hello");
 
 const COLOR = "red";
 
-echo GREETING . "<br>";
-echo COLOR;
+echo GREETING . "\n";
+echo COLOR . "\n"
 ?>
 ```
 
