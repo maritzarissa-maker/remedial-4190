@@ -2,10 +2,10 @@
 date: 2026-12-27
 tittle: "Kotln Operator Precedence"
 Group: "Kotln"
-sorts: 1
+sorts: 32
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
-description: "Membahas prioritas operator dalam Kotlin untuk menentukan urutan pengerjaan"
+description: "A Discussion of Operator Precedence in Kotlin for Determining the Order of Operations"
 ---
 
 ## General
@@ -131,7 +131,7 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
+Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility 
 Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
