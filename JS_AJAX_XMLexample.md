@@ -2,10 +2,10 @@
 date: 2026-12-27
 tittle: "JavaScript AJAX XML File"
 Group: "JavaScript"
-sorts: 1
+sorts: 321
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
-description: "Mengenai penjelasan contoh AJX XML File"
+description: "Explanation of an AJAX XML File Example"
 ---
 
 ## General 
@@ -388,7 +388,7 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
+Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility 
 Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia. 
