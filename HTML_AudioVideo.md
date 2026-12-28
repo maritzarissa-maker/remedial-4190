@@ -2,10 +2,10 @@
 date: 2026-12-27
 title: "HTML References Audio/Video"
 group: "HTML"
-sorts: 1
+sorts: 144
 terms: "programing"
 owner: Maritza Rafaliandra Yudhistira
-description: "Membahas *methods, properties, events* yang diguakan untuk memperoleh informasi `<audio>` dan `<video>`."
+description: "A discussion of the methods, properties, and events used to get information about <audio> and <video>."
 ---
 
 ## General
@@ -109,7 +109,7 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
+Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility
 Bagian Compayibility tidak disertakan karena pada halaman tidak tersedia.
