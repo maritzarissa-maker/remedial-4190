@@ -1,35 +1,17 @@
 ---
-title: "PHP RegEx Functions"
-desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elit erat, bibendum quis eleifend id."
-thumbnail: "asset/thumbnail.webp"
-author: 
-  - name: "Maritza Rafaliandra Yudhistira"
-    role: "writer"
-  - name: "John Doe"
-    role: "tester"
-published: "2026-12-08"
-modified: "2026-12-08"
-category:
-  - "linux"
-  - "package"
-  - "tech"
-tags:
-  - "noctalia"
-  - "wayland"
-  - "linux desktop"
+date: 2026-12-27
+tittle: "PHP RegEx Functions"
+Group: "PHP"
+sorts: 1
+terms: "programming"
+owner: Maritza Rafaliandra Yudhistira
+description: "Penjelesan mengenai fungsi Regular Expression dalam PHP. 
 ---
 
-## A. PHP Regular Expression Functions
-Pola khusus yang digunakan untuk mencari, mencocokkan, mengganti, atau memisahkan bagian tertentu dari teks. Terdapat beberapa fungsi RegEx yang umu digunakan dalam PHP, yaitu:
-| Fungsi | Kegunaan |
-| ------ | -------- |
-| `preg_match()` | Memeriksa apakah pola ditemukan dalam teks. Jika menemukan maka akan menghasilkan **1**,sedangkan jika tidak ditemukan menghasilkan **0**. |
-| `preg_match_all()` | Menghitung berapa kali pola tertentu muncul di teks |
-| `preg_replace()` | Mengganti bagian teks yang sesuai dengan pola menggunakan teks baru |
-| `preg_split()` | Memisahkan teks menjadi beberapa bagian dalam bentuk array berdasar pola tertentu |
-| `preg_grep()` | Memilih elemen array yang sesuai dengan pola yang ditentukan |
+## General 
+PHP menyediakan berbagai fungsi Regular Expression (RegEx) yang digunakan untuk mencari, mencocokkan, mengganti, dan memisahkan pola tertentu di dalam teks. RegEx membantu proses pengolahan teks berdasarkan pola yang sudah ditentukan. Terdapat 5 fungsi yaitu `preg_match()`, `preg_match_all()`, `preg_replace()`, `preg_split()`, `preg_grep()`.
 
-## B. PHP `preg_match()` Function
+### A. PHP `preg_match()` Function
 Digunakan untuk memeriksa apakah suatu pola ditemuka dalam teks. **1** jika pola ditemukan dan **0** jika pola tidak ditemukan. 
 ```
 <?php
@@ -40,7 +22,7 @@ echo preg_match($pattern, $str);
 ```
 Hasil yang keluar adalah **1** karena w3schools yang ingin dicari ditemukan dalam teks yang akan diperiksa.
 
-## C. PHP `preg_match_all()` Function
+### B. PHP `preg_match_all()` Function
 Digunakan untuk menghitung jumlah kemunculan suatu pola dalam teks. 
 ```
 <?php
@@ -51,7 +33,7 @@ echo preg_match_all($pattern, $str);
 ```
 Hasil yang dihasilkan adalah **4** karena pola kemunculan kata `ain` yang ingin dicari muncul 4 kali. 
 
-## D. PHP `preg_replace()` Function
+### C. PHP `preg_replace()` Function
 Digunakan untuk mengganti seluruh bagian teks yang cocok dengan pola tertentu menggunakan teks pengganti. 
 ```
 <?php
@@ -62,7 +44,7 @@ echo preg_replace($pattern, "W3Schools", $str);
 ```
 Hasil yang muncul menjadi **Visit W3Schools!** karena kata Microsoft diganti menggunakan `preg_replace()`.
 
-## E. PHP `preg_split()` Function
+### D. PHP `preg_split()` Function
 Digunakan untuk memisahkan teks menjadi beberapa bagian dalam bentuk array, pemisahan dilakukan berdasarkan pola yang ditemukan. 
 ```
 <?php
@@ -84,18 +66,20 @@ Array
 ```
 Teks dipisahkan berdasarkan spasi sehingga menghasilkan array.
 
-## F. PHP `preg_grep()` Function
+### E. PHP `preg_grep()` Function
 Digunakan untuk mencari elemen dalam sebuah array yang sesuai dengan pola tersebut. Fungsi ini menghasilkan array baru yang hanya berisi elemen yang cocok dengan pola pencarian. 
 ```
 <?php
 $input = [
-    "Indonesia",
-    "Myanmar",
-    "Singapore",
-    "Malaysia",
-    "Thailand"
+    "Red",
+    "Pink",
+    "Green",
+    "Blue",
+    "Purple"
 ];
+
 $result = preg_grep("/^p/i", $input);
+
 print_r($result);
 ?>
 ```
@@ -103,24 +87,26 @@ print_r($result);
 ```
 Array
 (
-  [1] => Myanmar
-  [3] => Malaysia
+  [1] => Pink
+  [4] => Purple
 )
 ```
 Menampilkan Myanmar dan Malaysia karena keduanya diawali huruf M.
 
-### Menggunakan PREG_GREP_INVERT
+### F. Menggunakan PREG_GREP_INVERT
 `preg_grep()` juga memiliki parameter ketiga, yaitu PREG_GREP_INVERT yang digunakan untuk membalik hasil pencarian. Antara lain array yang dihasilkan berisi elemen yang tidak cocok dengan pola.
 ```
 <?php
 $input = [
-    "Indonesia",
-    "Myanmar",
-    "Singapore",
-    "Malaysia",
-    "Thailand"
+    "Red",
+    "Pink",
+    "Green",
+    "Blue",
+    "Purple"
 ];
+
 $result = preg_grep("/^p/i", $input, PREG_GREP_INVERT);
+
 print_r($result);
 ?>
 ```
@@ -128,14 +114,14 @@ print_r($result);
 ```
 Array
 (
-  [0] => Indonesia
-  [2] => Singapore
-  [4] => Thailand
+  [0] => Red
+  [2] => Green
+  [3] => Blue
 )
 ```
 Hasilnya menampilkan warna yang tidak diawali dengan huruf P.
 
-## G. Grouping
+### G. Grouping
 Teknik dalam Reguler Expression yang menggunakan tanda kurung () untuk mengelompokkan pola tertentu. Grouping memiliki 2 kegunaan:
 1. Menggabungkan beberapa bagian pola agar dapat dikenai aturan tertentu secara bersamaa.
 2. Mengambil bagian tertentu dari teks yang sesuai dengan pola pencarian.
@@ -147,6 +133,15 @@ echo preg_match($pattern, $str);
 ?>
 ```
 Output yang keluar adalah **1** karena yang dicari adalah pola `ba(na){2}`, yaitu kata yang memiliki susunan `ba` diikuti oleh `na` sebanyak 2 kali yaitu banana.
+
+## Attribute 
+| Fungsi | Kegunaan |
+| ------ | -------- |
+| `preg_match()` | Memeriksa apakah pola ditemukan dalam teks. Jika menemukan maka akan menghasilkan **1**,sedangkan jika tidak ditemukan menghasilkan **0**. |
+| `preg_match_all()` | Menghitung berapa kali pola tertentu muncul di teks |
+| `preg_replace()` | Mengganti bagian teks yang sesuai dengan pola menggunakan teks baru |
+| `preg_split()` | Memisahkan teks menjadi beberapa bagian dalam bentuk array berdasar pola tertentu |
+| `preg_grep()` | Memilih elemen array yang sesuai dengan pola yang ditentukan |
 
 ## H. 5 Contoh
 ### Contoh 1. Memeriksa Nama
@@ -230,3 +225,17 @@ Array
   [5] => Kayden
 )
 ```
+## Security and Privacy 
+----
+
+## Techncal Summary
+----
+
+## Spesifications
+----
+
+## Compatibility 
+----
+
+## Reference
+W3Schools. (n.d.). PHP Regular Expression Functions. Retrieved December 28, 2026, from https://www.w3schools.com/php/php_regex_functions.asp
