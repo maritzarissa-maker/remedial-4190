@@ -230,16 +230,16 @@ Menu Rumah Makan Padang
 ```
 
 ## Security and Privacy
-----
+Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
 ## Technical Summary
-----
+Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Specification 
-----
+Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility
-----
+Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
 
 ## Reference
 W3Schools. (n.d.). _Web Accessibility - ARIA Attributes._ Retrieved December 27, 2026, from https://www.w3schools.com/html/html_accessibility_aria.asp
