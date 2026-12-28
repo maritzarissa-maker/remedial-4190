@@ -1,25 +1,14 @@
 ---
-title: "PHP  MYSQL where"
-desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elit erat, bibendum quis eleifend id."
-thumbnail: "asset/thumbnail.webp"
-author: 
-  - name: "Maritza Rafaliandra Yudhistira"
-    role: "writer"
-  - name: "John Doe"
-    role: "tester"
-published: "2026-12-08"
-modified: "2026-12-08"
-category:
-  - "linux"
-  - "package"
-  - "tech"
-tags:
-  - "noctalia"
-  - "wayland"
-  - "linux desktop"
+date: 2026-12-27
+tittle: "PHP MYSQL Where"
+Group: "PHP"
+sorts: 1
+terms: "programming"
+owner: Maritza Rafaliandra Yudhistira
+description: "Penjelesan penggunaan klausa SQL dalam PHP"
 ---
 
-## A. Memilih dan Menyaring Data dari Database MySQL
+## General
 `Where` pada SQL digunakan untuk menyaring data berdasarkan kondisi tertentu karena kita bisa mengambil data yang memenuhi kriteria yang ditentukan. 
 ```
 SELECT id, firstname, lastname
@@ -28,95 +17,30 @@ WHERE lastname = 'Gautama';
 ```
 Perintah tersebut digunakan untuk mengambil `id`, `firstname`, dan `lastname` dari tabel `MyGuest`, tetapi hanya mengambil baris yang memiliki `lastname` berupa **Gautama**. 
 
-## B. Memilih dan Menyaring data Menggunakan MySQLi
-MySQLi merupakan salah satu cara PHP untuk berkomunikasi dengan database MySQL. MySQLi dapat menjalankan perintah SQl termasuk mengambil data `Where`. Terdapat 2 cara penggunaan MySQLi, yaitu:
-### 1. MySQLi Object-Oriented
-Object-Oriented dibuat menggunakan objek mysqli. 
-```
-<?php
-$servername = "localhost";
-$username = "username";
-$password = "password";
-$dbname = "myDB";
+## Attribute
+### A. MySQLi Object-Oriented
+Object-Oriented dibuat menggunakan objek mysqli untuk menghubungkan PHP dengan database MySQL.
+| Fungsi atau metode | Kegunaan |
+| ------------------ | -------- |
+| new mysqli()	| Membuat koneksi ke database MySQL |
+| $conn->connect_error	| Memeriksa apakah terjadi kesalahan koneksi |
+| $conn->query($sql)	| Menjalankan perintah SQL |
+| $result->num_rows	| Memeriksa jumlah baris hasil query |
+| $result->fetch_assoc()	| Mengambil hasil query dalam bentuk array asosiatif |
+| $conn->close()	| Menutup koneksi database |
 
-// Membuat koneksi
-$conn = new mysqli($servername, $username, $password, $dbname);
-
-// Memeriksa koneksi
-if ($conn->connect_error) {
-    die("Connection failed: " . $conn->connect_error);
-}
-
-// Membuat query SQL
-$sql = "SELECT id, firstname, lastname
-        FROM MyGuests
-        WHERE lastname='Doe'";
-
-// Menjalankan query
-$result = $conn->query($sql);
-
-// Memeriksa hasil query
-if ($result->num_rows > 0) {
-
-    // Menampilkan setiap baris data
-    while($row = $result->fetch_assoc()) {
-        echo "id: " . $row["id"] .
-             " - Name: " . $row["firstname"] .
-             " " . $row["lastname"] . "<br>";
-    }
-
-} else {
-    echo "0 results";
-}
-
-// Menutup koneksi
-$conn->close();
-?>
-```
-### 2. MySQLi Procedural
+### B. MySQLi Procedural
 Pada metode ini, fungsi MySQLi dapat digunakan secara langsung untuk menghubungkan database, menjalankan query, dan mengambil hasilnya.
-```
-<?php
-$servername = "localhost";
-$username = "username";
-$password = "password";
-$dbname = "myDB";
+| Fungsi |	Kegunaan |
+| ------ | --------- |
+| mysqli_connect()	| Membuat koneksi ke database MySQL |
+| mysqli_connect_error()	| Menampilkan informasi kesalahan koneksi |
+| mysqli_query()	| Menjalankan perintah SQL |
+| mysqli_num_rows()	| Memeriksa jumlah baris hasil query |
+| mysqli_fetch_assoc()	| Mengambil hasil query dalam bentuk array asosiatif |
+| mysqli_close()	| Menutup koneksi database |
 
-// Membuat koneksi
-$conn = mysqli_connect($servername, $username, $password, $dbname);
-
-// Memeriksa koneksi
-if (!$conn) {
-    die("Connection failed: " . mysqli_connect_error());
-}
-
-// Membuat query SQL
-$sql = "SELECT id, firstname, lastname
-        FROM MyGuests
-        WHERE lastname='Doe'";
-
-// Menjalankan query
-$result = mysqli_query($conn, $sql);
-
-// Memeriksa hasil query
-if (mysqli_num_rows($result) > 0) {
-
-    // Menampilkan setiap baris data
-    while($row = mysqli_fetch_assoc($result)) {
-        echo "id: " . $row["id"] .
-             " - Name: " . $row["firstname"] .
-             " " . $row["lastname"] . "<br>";
-    }
-
-} else {
-    echo "0 results";
-}
-
-// Menutup koneksi
-mysqli_close($conn);
-?>
-```
-### Perbedaan Object-Oriented dan Procedural
+### C. Perbedaan Object-Oriented dan Procedural
 | Object-oriented | Procedural |
 | --------------- | ---------- |
 | Menggunakan objek mysqli | Menggunakan fungsi mysqli_ |
@@ -126,158 +50,28 @@ mysqli_close($conn);
 | `$result->fetch_assoc()`| `mysqli_fetch_assoc()` |
 | `$conn->close()` | `mysqli_close()` |
 
-## C. Put Result in HTML Table
+### D. Put Result in HTML Table
 Data yang sudah diambil dari database tidak harus ditampilkan sebagai teks biasa, dapat juga disajikan dalam bentuk tabel HTML agar terstruktur dan mudah dibaca. 
-```
-<?php
-$servername = "localhost";
-$username = "username";
-$password = "password";
-$dbname = "myDB";
+| Tag HTML	| Kegunaan |
+| --------- | -------- |
+| <table>	| Membuat tabel |
+| <tr>	| Membuat baris tabel |
+| <th>	| Membuat sel judul kolom |
+| <td>	| Membuat sel yang berisi data |
 
-// Membuat koneksi
-$conn = new mysqli($servername, $username, $password, $dbname);
+### E. Memilih dan Menyaring Data Menggunakan PDO
+PDO atau PHP Data Object merupakan metode yang digunakan PHP untuk terhubung dan berkomunikasi dengan database. PDO menyediakan cara untuk membuat koneksi, menjalankan query SQL, dan mengambil hasil data.
+| Fungsi atau metode | Kegunaan |
+| ------------------ | -------- |
+| new PDO()	| Membuat koneksi ke database |
+| setAttribute()	| Mengatur atribut koneksi PDO |
+| PDO::ATTR_ERRMODE	| Menentukan pengaturan pelaporan kesalahan |
+| PDO::ERRMODE_EXCEPTION	| Mengatur agar kesalahan ditangani melalui exception |
+| $conn->query()	| Menjalankan perintah SQL |
+| $result->rowCount()	| Memeriksa jumlah baris hasil query |
+| $result->fetch()	| Mengambil baris hasil query |
 
-// Memeriksa koneksi
-if ($conn->connect_error) {
-    die("Connection failed: " . $conn->connect_error);
-}
-
-// Membuat query
-$sql = "SELECT id, firstname, lastname
-        FROM MyGuests
-        WHERE lastname='Doe'";
-
-$result = $conn->query($sql);
-
-// Memeriksa hasil query
-if ($result->num_rows > 0) {
-
-    echo "<table border='1'>
-          <tr>
-          <th>ID</th>
-          <th>Name</th>
-          </tr>";
-
-    // Menampilkan data
-    while($row = $result->fetch_assoc()) {
-        echo "<tr>
-              <td>" . $row["id"] . "</td>
-              <td>" . $row["firstname"] . " " .
-              $row["lastname"] . "</td>
-              </tr>";
-    }
-
-    echo "</table>";
-
-} else {
-    echo "0 results";
-}
-
-// Menutup koneksi
-$conn->close();
-?>
-```
-`<table>` digunakan untuk membuat table, `<tr>`, digunakan untuk membuat garis tebal, `<th>`, diguanakan untuk membuat judul kolom, `<td>` digunakan untuk menampilkan isi data.
-
-## D. Memilih dan Menyaring Data Menggunakan PDO
-PDO atau PHP Data Object merupakan metode yang digunakan PHP untuk terhubung dan berkomunikasi dengan database. PDO menyediakan cara untuk membuat koleksi, menjalankan query SQL, dan mengambil hasil data.
-```
-<?php
-$servername = "localhost";
-$username = "username";
-$password = "password";
-$dbname = "myDB";
-
-try {
-    // Membuat koneksi
-    $conn = new PDO(
-        "mysql:host=$servername;dbname=$dbname",
-        $username,
-        $password
-    );
-
-    // Mengatur mode kesalahan PDO
-    $conn->setAttribute(
-        PDO::ATTR_ERRMODE,
-        PDO::ERRMODE_EXCEPTION
-    );
-
-} catch(PDOException $e) {
-    die("Could not connect. " . $e->getMessage());
-}
-
-try {
-    // Membuat query
-    $sql = "SELECT id, firstname, lastname
-            FROM MyGuests
-            WHERE lastname='Doe'";
-
-    // Menjalankan query
-    $result = $conn->query($sql);
-
-    // Memeriksa hasil query
-    if ($result->rowCount() > 0) {
-
-        echo "<table border='1'>
-              <tr>
-              <th>ID</th>
-              <th>Firstname</th>
-              <th>Lastname</th>
-              </tr>";
-
-        // Menampilkan data
-        while($row = $result->fetch()) {
-            echo "<tr>";
-            echo "<td>" . $row['id'] . "</td>";
-            echo "<td>" . $row['firstname'] . "</td>";
-            echo "<td>" . $row['lastname'] . "</td>";
-            echo "</tr>";
-        }
-
-        echo "</table>";
-
-        unset($result);
-
-    } else {
-        echo "No records found.";
-    }
-
-} catch(PDOException $e) {
-    echo "Error: " . $e->getMessage();
-}
-
-// Menutup koneksi
-$conn = null;
-?>
-```
-
-## E. 5 Contoh 
-**Database**
-*SQL untuk tabel dan mengisi data:*
-```
-CREATE DATABASE perpustakaan;
-
-USE perpustakaan;
-
-CREATE TABLE buku (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    judul VARCHAR(100),
-    penulis VARCHAR(100),
-    kategori VARCHAR(50),
-    tahun INT,
-    stok INT
-);
-
-INSERT INTO buku (judul, penulis, kategori, tahun, stok)
-VALUES
-('Surat Untuk Jenaka', 'Gigrey', 'Fantasi', 2024, 5),
-('Pesta Halloween', 'Agatha Christie', 'Misteri', 1969, 8),
-('Hello, Cello', 'Nadia Ristivani', 'Novel', 2022, 3),
-('Before May', 'KIL', 'Novel', 2022, 6),
-('Kembali ke Batavia', 'Gigrey', 'Petualangan', 2025, 10);
-```
-
+## Example
 ### Contoh 1. Buku Berdasarkan Kategori
 ```
 <?php
@@ -287,7 +81,8 @@ if ($conn->connect_error) {
     die("Koneksi gagal: " . $conn->connect_error);
 }
 
-$sql = "SELECT * FROM buku WHERE kategori='Novel'";
+$sql = "SELECT * FROM buku
+        WHERE kategori='Novel'";
 
 $result = $conn->query($sql);
 
@@ -318,18 +113,19 @@ Kategori: Novel
 ### Contoh 2. Berdasarkan Nama Penulis
 ```
 <?php
-$conn = new mysqli("localhost", "root", "", "perpustakaan");
+$conn = mysqli_connect("localhost", "root", "", "perpustakaan");
 
-if ($conn->connect_error) {
-    die("Koneksi gagal: " . $conn->connect_error);
+if (!$conn) {
+    die("Koneksi gagal: " . mysqli_connect_error());
 }
 
-$sql = "SELECT * FROM buku WHERE penulis='Gigrey'";
+$sql = "SELECT * FROM buku
+        WHERE penulis='Gigrey'";
 
-$result = $conn->query($sql);
+$result = mysqli_query($conn, $sql);
 
-if ($result->num_rows > 0) {
-    while ($row = $result->fetch_assoc()) {
+if (mysqli_num_rows($result) > 0) {
+    while ($row = mysqli_fetch_assoc($result)) {
         echo "Judul: " . $row["judul"] . "<br>";
         echo "Penulis: " . $row["penulis"] . "<br><br>";
     }
@@ -337,7 +133,7 @@ if ($result->num_rows > 0) {
     echo "Buku tidak ditemukan.";
 }
 
-$conn->close();
+mysqli_close($conn);
 ?>
 ```
 **Output**
@@ -358,15 +154,23 @@ if ($conn->connect_error) {
     die("Koneksi gagal: " . $conn->connect_error);
 }
 
-$sql = "SELECT * FROM buku WHERE tahun=2022";
+$sql = "SELECT * FROM buku
+        WHERE tahun=2022";
 
 $result = $conn->query($sql);
 
 if ($result->num_rows > 0) {
+    echo "<table border='1'>";
+    echo "<tr><th>Judul</th><th>Tahun</th></tr>";
+
     while ($row = $result->fetch_assoc()) {
-        echo "Judul: " . $row["judul"] . "<br>";
-        echo "Tahun Terbit: " . $row["tahun"] . "<br><br>";
+        echo "<tr>";
+        echo "<td>" . $row["judul"] . "</td>";
+        echo "<td>" . $row["tahun"] . "</td>";
+        echo "</tr>";
     }
+
+    echo "</table>";
 } else {
     echo "Buku tidak ditemukan.";
 }
@@ -386,41 +190,53 @@ Tahun Terbit: 2022
 ### Contoh 4. Buku dengan Stok Lebih dari 5
 ```
 <?php
-$conn = new mysqli("localhost", "root", "", "perpustakaan");
+$servername = "localhost";
+$username = "root";
+$password = "";
+$dbname = "perpustakaan";
 
-if ($conn->connect_error) {
-    die("Koneksi gagal: " . $conn->connect_error);
-}
+try {
+    $conn = new PDO(
+        "mysql:host=$servername;dbname=$dbname",
+        $username,
+        $password
+    );
 
-$sql = "SELECT * FROM buku WHERE stok > 5";
+    $conn->setAttribute(
+        PDO::ATTR_ERRMODE,
+        PDO::ERRMODE_EXCEPTION
+    );
 
-$result = $conn->query($sql);
+    $sql = "SELECT * FROM buku
+            WHERE judul='Hello, Cello'";
 
-if ($result->num_rows > 0) {
-    while ($row = $result->fetch_assoc()) {
-        echo "Judul: " . $row["judul"] . "<br>";
-        echo "Stok: " . $row["stok"] . "<br><br>";
+    $result = $conn->query($sql);
+
+    if ($result->rowCount() > 0) {
+        while ($row = $result->fetch()) {
+            echo "Judul: " . $row["judul"] . "<br>";
+            echo "Penulis: " . $row["penulis"] . "<br>";
+            echo "Tahun: " . $row["tahun"] . "<br>";
+        }
+    } else {
+        echo "Buku tidak ditemukan.";
     }
-} else {
-    echo "Tidak ada buku dengan stok lebih dari 5.";
+
+} catch (PDOException $e) {
+    echo "Error: " . $e->getMessage();
 }
 
-$conn->close();
+$conn = null;
 ?>
 ```
 **Output**
 ```
-Judul: Pesta Halloween
-Stok: 8
-
-Judul: Before May 
-Stok: 6
-
-Judul: Kembali ke Batavia
-Stok: 10
+Judul: Hello, Cello
+Penulis: Nadia Ristivani
+Tahun: 2022
 ```
 
-### Contoh 5. Berdasarkan 2 Kondisi
+### Contoh 5. Berdasarkan Jumlah Stok
 ```
 <?php
 $conn = new mysqli("localhost", "root", "", "perpustakaan");
@@ -430,15 +246,14 @@ if ($conn->connect_error) {
 }
 
 $sql = "SELECT * FROM buku
-        WHERE kategori='Novel' AND stok > 3";
+        WHERE stok=5";
 
 $result = $conn->query($sql);
 
 if ($result->num_rows > 0) {
     while ($row = $result->fetch_assoc()) {
         echo "Judul: " . $row["judul"] . "<br>";
-        echo "Kategori: " . $row["kategori"] . "<br>";
-        echo "Stok: " . $row["stok"] . "<br><br>";
+        echo "Stok: " . $row["stok"] . "<br>";
     }
 } else {
     echo "Buku tidak ditemukan.";
@@ -449,7 +264,21 @@ $conn->close();
 ```
 **Output**
 ```
-Judul: Before May
-Kategori: Novel
-Stok: 6
+Judul: Surat untuk Jenaka
+Stok: 5
 ```
+
+## Security and Privacy 
+----
+
+## Techncal Summary
+----
+
+## Spesifications
+----
+
+## Compatibility 
+----
+
+## Reference
+W3Schools. (n.d.). PHP MySQL The WHERE Clause. Retrieved December 28, 2026, from https://www.w3schools.com/php/php_mysql_select_where.asp
