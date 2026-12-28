@@ -2,10 +2,10 @@
 date: 2026-12-27
 tittle: "JavaScript JSON Syntax"
 Group: "JavaScript"
-sorts: 1
+sorts: 204
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
-description: "Penjelesan mengenai kepenulisan JSON"
+description: "Explanation of JSON Syntax"
 ---
 
 ## Genegeral 
@@ -216,7 +216,7 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
+Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility
 Sintaks JSON terinspirasi dari JavaScript, bedanya memiliki aturan penulisan yang lebih ketat dan harus mengikuti format penulisan yang telah ditentukan.
