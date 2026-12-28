@@ -2,10 +2,10 @@
 date: 2026-12-27
 tittle: "Kotlin Enum"
 Group: "Kotlin"
-sorts: 1
+sorts: 64
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
-description: "Membahas Enum Classes dalam Kotlin yang digunakan untuk membuat kumpulan pilihan yang sudah ditentukan sebelumnya." 
+description: "A Discussion of Enum Classes in Kotlin, Used to Create a Predefined Set of Options" 
 ---
 
 ## General 
@@ -235,7 +235,7 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
+Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility 
 Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
