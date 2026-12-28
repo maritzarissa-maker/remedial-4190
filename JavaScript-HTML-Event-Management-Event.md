@@ -1,6 +1,6 @@
 ---
 date: 2026-12-27
-tittle: "JavaScript Management Event"
+tittle: "JavaScript HTML Event Management Event"
 Group: "JavaScript"
 sorts: 68
 terms: "programming"
