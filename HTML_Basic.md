@@ -1,6 +1,6 @@
 ---
 date: 2026-12-27
-tittle: "HTML ARIA AttributesBasic"
+tittle: "HTML Basic"
 Group: "HTML"
 sorts: 1
 terms: "programming"
@@ -208,16 +208,16 @@ Kunjungi W3Schools
 ```
 
 ## Security and Privacy 
-----
+Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
 ## Technical Summary 
-----
+Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesification
-----
+Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility 
-----
+Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
 
 ## Reference
 W3Schools. (n.d.). HTML Basic. Retrieved December 27, 2026, from https://www.w3schools.com/html/html_basic.asp
