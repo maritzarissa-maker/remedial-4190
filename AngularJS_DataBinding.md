@@ -180,16 +180,16 @@ app.controller('myCtrl', function($scope) {
 **Deskripsi buku: Buku ini membahas sejarah perkembangan perpustakaan di Indonesia**
 
 ## Security and Privacy 
-----
+Bagian security and privacy tidak disertakan dalam halaman AngularJS Data Binding
 
 ## Technical Summary
-----
+Bagian Technical Summary tidak disertakan karena dalam halaman tidak tersedia.
 
 ## Specification
-----
+Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility
-----
+Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
 
 ## Reference
 W3Schools. (n.d.). _AngularjS Data Binding._ Retrived Desember 27, 2026, from https://www.w3schools.com/angularjs/angularjs_databinding.asp
