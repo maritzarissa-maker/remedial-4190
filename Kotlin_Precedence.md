@@ -1,41 +1,31 @@
 ---
-title: "Kotlin Precedence"
-desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elit erat, bibendum quis eleifend id."
-thumbnail: "asset/thumbnail.webp"
-author: 
-  - name: "Maritza Rafaliandra Yudhistira"
-    role: "writer"
-  - name: "John Doe"
-    role: "tester"
-published: "2026-12-08"
-modified: "2026-12-08"
-category:
-  - "linux"
-  - "package"
-  - "tech"
-tags:
-  - "noctalia"
-  - "wayland"
-  - "linux desktop"
+date: 2026-12-27
+tittle: "Kotln Operator Precedence"
+Group: "Kotln"
+sorts: 1
+terms: "programming"
+owner: Maritza Rafaliandra Yudhistira
+description: "Membahas prioritas operator dalam Kotlin untuk menentukan urutan pengerjaan"
 ---
 
-## A. Kotlin Operator Precedence 
+## General
+### A. Kotlin Operator Precedence 
 Operator Precendence atau bisa diartikan sebagai prioritas operator adalah aturan yang menentukan urutan pengerjaan operator dalam sebuah perhitungan. Jika dalam satu baris terdapat beberapa operator, Kotlin akan menentukan operator mana yang harus dikerjakan duluan. Contohnya terdapat dalam Matematika.
  ```
  val result = 2 + 3 * 4
- printIn(result)
+ println(result)
  ```
  Hasilnya adalah **14** karena perkalian dan pembagian dikerjakan lebih dulu, lalu mengerjakan penjumlahan dan pengurangan.
 
-## B. Parentheses Come First (Tanda Kurung lebih dulu)
+### B. Parentheses Come First (Tanda Kurung lebih dulu)
 Tanda kurung () digunakan untuk menentukan urutan pengerjaan operasi yang akan dihitung lebih dulu. Dengantanda kurung, program akan tau bagian mana dahulu yang harus dikerjakan, meskipun memiliki prioritas lebih rendah.
 ```
 val result = (2 + 3) * 4
-printIn(result)
+println(result)
 ```
 Hasilnya adalah **20** karena **(2 + 3)** dikerjakan lebih dahulu lalu hasilnya baru dikali dengan **4**.
 
-## C. Order of Operations (urutan prioritas operator)
+### C. Order of Operations (urutan prioritas operator)
 Bahasa ini memiliki urutan prioritas yang digunakan sebagai pedoman ketika terdapat beberapa operator dalam satu baris.
 Prioritas | Operator | Keterangan |
 --------- | -------- | ---------- |
@@ -51,10 +41,28 @@ Prioritas | Operator | Keterangan |
 
 Jika terdapat dua operator dengan tingkat prioritas yang sama maka akan dikerjakan dari kiri ke kanan. Operasi perhitungan dikerjakan sebelum operasi perbandingan.
 
-## D. AND (&&) Before OR (||)
+### D. AND (&&) Before OR (||)
 AND (&&) memiliki prioritas lebih tinggi dibanding OR (||). Jika kedua operator tersebut digunakan dalam satu baris, AND (&&) akan dioperasikan lebih dulu. 
 
-## E. Contoh 
+## Attribute
+| Jenis Operator | Operator | Fungsi |
+|----------------|----------|--------|
+| Tanda kurung | ( ) | Menentukan operasi yang harus dikerjakan terlebih dahulu. |
+| Increment | ++ | Menambah nilai sebanyak 1. |
+| Decrement | -- | Mengurangi nilai sebanyak 1. |
+| Logical NOT | ! | Membalikkan nilai logika true menjadi false, atau sebaliknya. |
+| Perkalian | * | Mengalikan dua nilai. |
+| Pembagian | / | Membagi suatu nilai dengan nilai lainnya. |
+| Modulus | % | Menghasilkan sisa pembagian. |
+| Penjumlahan | + | Menjumlahkan dua nilai. |
+| Pengurangan | - | Mengurangi suatu nilai dengan nilai lainnya. |
+| Perbandingan | <, >, <=, >= | Membandingkan dua nilai. |
+| Kesetaraan | ==, != | Memeriksa apakah dua nilai sama atau berbeda. |
+| Logical AND | && | Menghasilkan true jika kedua kondisi bernilai benar. |
+| Logical OR | || | Menghasilkan true jika setidaknya satu kondisi bernilai benar. |
+| Penugasan | =, +=, -=, *=, /= | Memberikan atau memperbarui nilai variabel. |
+
+## Example
 ### Contoh 1
 ```
 fun main () {
@@ -62,7 +70,7 @@ fun main () {
   val b = 5
   val c = 2 
   val hasil = a + b * c
-  printIn("Hasil perhitungan: $hasil")
+  println("Hasil perhitungan: $hasil")
 }
 ```
  **Hasil: 20** 
@@ -74,7 +82,7 @@ fun main () {
   val jumlah_barang = 3
   val diskon = 5000
   val total = (harga_barang * jumlah_barang) - diskon
-  printIn("Total pembayaran: %total")
+  println("Total pembayaran: $total")
 }
 ```
 **Total pembayaran; 25000**
@@ -86,7 +94,7 @@ fun main () {
   val nilai_kedua = 15 
   val batasNilai = 80 
   val hasil = nilai_pertama + nilai_kedua >= batasNilai
-  printI("Apakah lulus? %hasil")
+  println("Apakah lulus? $hasil")
 }
 ```
 **Apakah lulus? true** 
@@ -98,7 +106,7 @@ fun main() {
   val tiket = false
   val undangan_khusus = true
   val masuk_ruangan = kartu || tiket && undangan_khusus
-  printIn("Boleh masuk ruangan: %masuk_ruangan")
+  println("Boleh masuk ruangan: $masukRuangan")
 }
 ```
 **Boleh masuk ruangan: true**  
@@ -107,11 +115,26 @@ fun main() {
 ```
 fun main() { 
   var angka = 5 
-  var hasil = ++angka = 2
-  printIn("Nilai angka: %angka")
-  printIn("Hasil perkalian: %hasil")
+  var hasil = ++angka * 2
+  println("Nilai angka: $angka")
+  println("Hasil perkalian: $hasil")
 }
 ```
 **Nilai angka: 6**
 
 **Nilai perkalian: 12**
+
+## Security and Privacy 
+----
+
+## Techncal Summary
+----
+
+## Spesifications
+----
+
+## Compatibility 
+----
+
+## Reference
+W3Schools. (n.d.). Kotlin Operator Precedence. Retrieved December 27, 2026, from https://www.w3schools.com/kotlin/kotlin_operators_precedence.php
