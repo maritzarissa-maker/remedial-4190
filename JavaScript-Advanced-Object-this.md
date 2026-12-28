@@ -1,6 +1,6 @@
 ---
 date: 2026-12-27
-tittle: "JavaScript Object this"
+tittle: "JavaScript Advanced Object this"
 Group: "JavaScript"
 sorts: 284
 terms: "programming"
