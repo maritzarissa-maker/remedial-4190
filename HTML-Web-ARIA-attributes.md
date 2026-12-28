@@ -1,6 +1,6 @@
 ---
 date: 2026-12-27
-tittle: "HTML ARIA Attributes"
+tittle: "HTML Web Accessibility ARIA Attributes"
 Group: "HTML"
 sorts: 126
 terms: "programming"
