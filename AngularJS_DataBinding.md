@@ -2,10 +2,10 @@
 date: 2026-12-27
 tittle: "AngularJS Data Binding"
 group: "AngularJS"
-sorts: 1
+sorts: 5
 terms: "programing"
 owner: Maritza Rafaliandra Yudhistira
-description: Penjelasan isi dan bagian AngularJS Data Binding
+description: "Explanation of the Contents and Parts of AngularJS Data Binding"
 ---
 
 ## General 
@@ -186,7 +186,7 @@ Bagian security and privacy tidak disertakan dalam halaman AngularJS Data Bindin
 Bagian Technical Summary tidak disertakan karena dalam halaman tidak tersedia.
 
 ## Specification
-Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
+Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility
 Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
