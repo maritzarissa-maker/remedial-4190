@@ -2,10 +2,10 @@
 date: 2026-12-27
 tittle: "JavaScript Object this"
 Group: "JavaScript"
-sorts: 1
+sorts: 284
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
-description: "Penjelesan kegunaan keyword `this` terutama untuk akses objek" 
+description: "Explanation of the Use of the this Keyword, Especially for Accessing Object" 
 ---
 
 ## General
@@ -184,7 +184,7 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
+Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility 
 Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
