@@ -2,7 +2,7 @@
 date: 2026-12-28
 tittle: "JavaScript RegExp Code Challenge"
 Group: "JavaScript"
-sorts: 21
+sorts: 1
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
 description: "Penjelesan HTML basic dan contoh penulisannya"
