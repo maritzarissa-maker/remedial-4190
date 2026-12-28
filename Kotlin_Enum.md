@@ -38,7 +38,7 @@ enum class Level {
 }
 fun main() {
   val myLevel = Level.MEDIUM
-  printIn(myLevel)
+  println(myLevel)
 }
 ```
 Hasil yang akan ditampilkan adalah **MEDIUM**. 
@@ -60,7 +60,7 @@ fun main() {
     Level.MEDIUM -> "Level sedang"
     Level.HIGH -> "Level tinggi"
   }
-  printIn(text)
+  println(text)
 }
 ```
 Hasil yang keluar adalah **Level sedang** karena variabel myLevel menyimpan nilai MEDIUM, sedangkan perintah ``when`` memeriksa nilai yang tersimpan di dalamvariabel tersebut. Karena seluruh Enum sudah dimasukkan ke dalam ``when`` maka tidak diperlukan lagi ``else``. Namun, jika masih ada nilai Enum yang masih belum diperiksa dan tidak terdapat ``else``, maka Kotlin akan menampilkan error.
@@ -75,7 +75,7 @@ enum class Level {
 }
 fun main() {
   for (level inLevel.entries) {
-    printIn(level)
+    printin(level)
   }
 }
 ```
@@ -96,8 +96,8 @@ enum class Level {
 }
 fun main() {
   val myLevel =Level.HIGH
-  printIn(myLevel.name)
-  printIn(myLevel.ordinal)
+  println(myLevel.name)
+  println(myLevel.ordinal)
 }
 ```
 Hasil yang akan keluar adalah **HIGH** dan **2**. `myLevel.name` digunakan untuk mengambil nilai Enum, yaitu **HIGH** dan `myLevel.ordinal` digunakan untuk mengambil posisi nilai dalam daftar, karena **HIGH** berada di urutan kedua, maka angka 2 akan keluar.
@@ -112,7 +112,7 @@ enum class Color(val hex:String) {
 }
 fun main() {
   val myColor = Color.GREEN
-  printIn(myColor.hex)
+  println(myColor.hex)
 }
 ```
 Hasil yang akan keluar dari kode tersebut adalah **#00FF00** karena `val hex: String` merupakan properti yang digunakan untuk menyimpan kode sedangkan `myColor.hex` digunakan untuk mengambil kode warna yang dimiliki oleh nilai tersebut.
@@ -147,7 +147,7 @@ enum class Keanggotaan {
 }
 fun main() {
   val anggota = Keanggotaan.PREMIUM
-  printIn("Jenis anggota: $anggota")
+  println("Jenis anggota: $anggota")
 }
 ```
 **Jenis anggota: PREMIUM** 
@@ -166,7 +166,7 @@ fun main() {
       Status.DIKIRIM -> "Pesanan sedang dikirim"
       Status.SELESAI -> "Pesanan telah tiba"
   }
-  printIn(keterangan) 
+  println(keterangan) 
 }
 ```
 **Pesanan sedang diproses**
@@ -184,7 +184,7 @@ enum class Hari {
 }
 fun main() {
   for (hari in Hari.entries) {
-    printIn(hari)
+    println(hari)
   }
 }
 ```
@@ -205,8 +205,8 @@ enum class Warna {
 }
 fun main() {
   val lampu_lalulintas = Warna.HIJAU
-  printIn("Nama warna: ${lampu_lalulintas.name}")
-  printIn("Urutan warna: ${lampu_lalulintas.ordinal}")
+  println("Nama warna: ${lampu_lalulintas.name}")
+  println("Urutan warna: ${lampu_lalulintas.ordinal}")
 }
 ```
 **Nama warna: HIJAU**
@@ -221,8 +221,8 @@ enum class Pengiriman(val biaya: Int) {
 }
 fun main() {
   val layanan = Pengiriman.SAME_DAY
-  printIn("Layanan: ${layanan.name}")
-  printIn("Biaya pengiriman: Rp${layanan.biaya}")
+  println("Layanan: ${layanan.name}")
+  println("Biaya pengiriman: Rp${layanan.biaya}")
 }
 ```
 ***Layanan: EXPRESS**
