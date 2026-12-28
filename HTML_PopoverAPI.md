@@ -296,13 +296,13 @@ Cara Menggunakan Website
 ```
 
 ## Security and Privacy 
-----
+Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
 ## Techncal Summary
-----
+Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-----
+Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility 
 Terdapat beberap browser yang mendukung penggunaan Popover API secara penuh, yaitu: 
