@@ -2,10 +2,10 @@
 date: 2026-12-27
 tittle: "HTML Basic"
 Group: "HTML"
-sorts: 1
+sorts: 3
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
-description: "Penjelesan HTML basic dan contoh penulisannya"
+description: "Explanation of HTML Basics and Writing Examples"
 ---
 
 ## General 
@@ -214,7 +214,7 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesification
-Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
+Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility 
 Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
