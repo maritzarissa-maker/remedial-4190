@@ -269,16 +269,16 @@ Stok: 5
 ```
 
 ## Security and Privacy 
-----
+Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
 ## Techncal Summary
-----
+Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-----
+Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility 
-----
+Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
 
 ## Reference
 W3Schools. (n.d.). PHP MySQL The WHERE Clause. Retrieved December 28, 2026, from https://www.w3schools.com/php/php_mysql_select_where.asp
