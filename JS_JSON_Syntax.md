@@ -210,13 +210,13 @@ console.log("Denda: " + peminjaman.denda);
 **Denda: null**
 
 ## Security and Privacy 
-----
+Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
 ## Techncal Summary
-----
+Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-----
+Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility
 Sintaks JSON terinspirasi dari JavaScript, bedanya memiliki aturan penulisan yang lebih ketat dan harus mengikuti format penulisan yang telah ditentukan.
