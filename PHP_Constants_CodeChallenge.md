@@ -1,20 +1,40 @@
 ---
-title: "PHP Constant Code Challenge"
-desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elit erat, bibendum quis eleifend id."
-thumbnail: "asset/thumbnail.webp"
-author: 
-  - name: "Maritza Rafaliandra Yudhistira"
-    role: "writer"
-  - name: "John Doe"
-    role: "tester"
-published: "2026-12-08"
-modified: "2026-12-08"
-category:
-  - "linux"
-  - "package"
-  - "tech"
-tags:
-  - "noctalia"
-  - "wayland"
-  - "linux desktop"
+date: 2026-12-27
+tittle: "PHP Constants Code Challenge"
+Group: "PHP"
+sorts: 1
+terms: "programming"
+owner: Maritza Rafaliandra Yudhistira
+description: "Mmeberikan contoh code challenge"
 ---
+
+## Code Challenge
+
+### Permasalahan
+Di dalam editor PHP, selesaikan tiga instruksi berikut:
+1. Gunakan define() untuk membuat konstanta bernama GREETING dengan nilai Hello.
+2. Gunakan keyword const untuk membuat konstanta bernama COLOR dengan nilai red.
+3. Tampilkan kedua konstanta, masing-masing pada baris yang berbeda.
+Agar menghasilkan
+```
+Hello
+red
+```
+
+### Solusi
+```
+<?php
+define("GREETING", "Hello");
+
+const COLOR = "red";
+
+echo GREETING . "<br>";
+echo COLOR;
+?>
+```
+
+### Output
+```
+Hello
+red
+```
