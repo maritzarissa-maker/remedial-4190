@@ -193,10 +193,10 @@ console.log(dataJSON);
 **{"judul":"Pesta Halloween","penulis":"Agatha Christie"}**
 
 ## Security and Privacy 
-----
+Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
 ## Techncal Summary
-----
+Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
 | Spesifikasi | Keterangan | 
