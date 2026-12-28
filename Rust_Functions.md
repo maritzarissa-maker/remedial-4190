@@ -2,10 +2,10 @@
 date: 2026-12-27
 tittle: "Rust Function"
 Group: "Rust"
-sorts: 1
+sorts: 12
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
-description: "Penjelesan fungsi dalam Rust"
+description: "Explanation of Functions in Rust"
 ---
 
 ## General
