@@ -2,10 +2,10 @@
 date: 2026-12-27
 tittle: "HTML Popover API"
 Group: "HTML"
-sorts: 1
+sorts: 134
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
-description: "Penjelesan fitur tambahan HTML yaitu Popover API untuk pengembangan elemen pop-up"
+description: "Explanation of an Additional HTML Feature: the Popover API for Developing Pop-up Elements"
 ---
 
 ## General 
@@ -302,7 +302,7 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
+Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility 
 Terdapat beberap browser yang mendukung penggunaan Popover API secara penuh, yaitu: 
