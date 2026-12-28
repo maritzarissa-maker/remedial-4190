@@ -2,10 +2,10 @@
 date: 2026-12-27
 tittle: "PHP Constants Code Challenge"
 Group: "PHP"
-sorts: 1
+sorts: 18
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
-description: "Mmeberikan contoh code challenge"
+description: "Providing an Example of a PHP Constants Code Challenge"
 ---
 
 ## Code Challenge
@@ -17,16 +17,16 @@ Di dalam editor PHP, selesaikan tiga instruksi berikut:
 3. Tampilkan kedua konstanta, masing-masing pada baris yang berbeda.
 Agar menghasilkan
 ```
-Hello
-red
+Hi!
+ivory
 ```
 
 ### Solusi
 ```
 <?php
-define("GREETING", "Hello");
+define("GREETING", "Hi!");
 
-const COLOR = "red";
+const COLOR = "ivory";
 
 echo GREETING . "\n";
 echo COLOR . "\n"
@@ -35,6 +35,6 @@ echo COLOR . "\n"
 
 ### Output
 ```
-Hello
-red
+Hi!
+ivory
 ```
