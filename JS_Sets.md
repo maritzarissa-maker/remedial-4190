@@ -2,10 +2,10 @@
 date: 2026-12-27
 tittle: "JavaScript Sets"
 Group: "JavaScript"
-sorts: 1
+sorts: 158
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
-description: "Penjelesan materi Sets pada JavaScript, struktur data untuk menyimpan nilai unik." 
+description: "Explanation of Sets in JavaScript, a Data Structure for Storing Unique Values" 
 ---
 
 ## General 
@@ -167,7 +167,7 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-Bagian Specificarion tidak disertakan karena pada halaman tidak tersedia.
+Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility 
 JavaAcript Set merupakan fitur **ES6 (ECMAScript 2015)** yang sudah didukung penuh oleh browser.|
